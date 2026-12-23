@@ -185,3 +185,54 @@
 @media(max-width:620px){.masthead nav{min-width:0;scrollbar-width:thin;padding-bottom:3px;scroll-padding-inline:6px}.masthead nav a{padding:7px 2px}.language button{min-height:38px;min-width:40px}.detail-gallery .zoom,.travel-gallery .zoom{min-width:0}.travel-page h1{overflow-wrap:anywhere}.lightbox-nav button{min-width:44px;min-height:44px}html{scroll-padding-top:128px}}
 @media(max-width:360px){.masthead .wordmark span{display:none}.masthead{gap:8px 12px}.wrap{width:calc(100% - 28px)}.section-title{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* Homepage editorial rhythm: a modest identity and a consistent reading grid. */
+.home-page .wrap{max-width:1100px}
+.home-page #top.hero{max-width:1100px;grid-template-columns:minmax(0,560px) 150px;justify-content:start;column-gap:clamp(28px,6vw,80px);padding-block:29px 32px}
+.home-page #top h1{font-size:clamp(2.35rem,4vw,3.2rem);font-weight:500;letter-spacing:-.045em;line-height:1.13;margin-bottom:14px}
+.home-page #top h1 span{font-size:.53em;letter-spacing:-.025em;margin-top:.25em}
+.home-page #top .intro{max-width:58ch;line-height:1.75;margin-bottom:13px;font-size:1rem}
+.home-page #top .hero-portrait{justify-self:start}
+.home-page .section-inner{padding-block:58px}
+.home-page .section-title{padding-bottom:14px;margin-bottom:26px}
+.home-page h2{font-size:clamp(1.9rem,3.4vw,2.65rem);letter-spacing:-.025em}
+.home-page h2 span{font-size:.58em;margin-left:.4em;letter-spacing:-.015em}
+.home-page .film-entry{grid-template-columns:minmax(0,228px) minmax(0,1fr);gap:clamp(24px,4vw,48px);padding:28px 0}
+.home-page .film-entry:first-child{padding-top:0}
+.home-page .film-poster-wrap{justify-content:flex-start}
+.home-page .film-poster{width:auto;max-width:100%;background:transparent}
+.home-page .film-poster img{width:auto;max-width:100%;max-height:300px;object-fit:contain;object-position:top left}
+.home-page .film-poster-pending{max-width:200px;aspect-ratio:3/4}
+.home-page .film-description h3{font-size:clamp(1.5rem,2.6vw,2.05rem);line-height:1.27}
+.home-page .film-original-title{font-size:1rem;margin-top:5px}
+.home-page .film-meta{margin:11px 0 14px}
+.home-page .film-synopsis{max-width:76ch;line-height:1.8}
+.home-page .film-view{display:inline-block;margin-top:13px}
+.home-page .dark .fine{color:#c1c9bf}
+.home-page .magazine-heading h3{font-size:clamp(1.7rem,3.2vw,2.5rem)}
+.home-page .magazine-heading{gap:28px;margin-bottom:25px;align-items:center}
+.home-page .magazine-grid{gap:22px 16px}
+.home-page .merch-series{margin-top:34px;padding-top:24px}
+.home-page .friends-books{margin-top:34px}
+@media(max-width:900px){
+ .home-page #top.hero{grid-template-columns:minmax(0,1fr) 132px;gap:32px}
+ .home-page .film-entry{grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:24px}
+ .home-page .section-inner{padding-block:48px}
+}
+@media(max-width:620px){
+ .home-page #top.hero{grid-template-columns:minmax(0,1fr) minmax(76px,94px);gap:16px;padding-block:22px 26px}
+ .home-page #top h1{font-size:clamp(1.75rem,7.4vw,2.1rem);margin-bottom:10px}
+ .home-page #top .intro{font-size:.89rem;line-height:1.65;margin-bottom:10px}
+ .home-page .section-inner{padding-block:38px}
+ .home-page .section-title{margin-bottom:20px;padding-bottom:12px}
+ .home-page .section-title h2 span,.home-page .about-grid h2 span{margin-left:0}
+ .home-page .film-entry{grid-template-columns:1fr;gap:16px;padding:24px 0}
+ .home-page .film-poster-wrap{justify-content:center}
+ .home-page .film-poster img{max-height:245px;object-position:center}
+ .home-page .film-poster-pending{max-width:100%;aspect-ratio:16/7}
+ .home-page .film-description h3{font-size:1.55rem}
+ .home-page .film-synopsis{line-height:1.8;font-size:.96rem}
+ .home-page .magazine-heading{gap:14px;margin-bottom:20px}
+ .home-page .magazine-grid{gap:18px 12px}
+}
