@@ -172,3 +172,6 @@
  #journeys .journey-link{font-size:.8rem}
  #journeys .journey-pause{width:30px;height:30px;right:9px;bottom:9px}
 }
+
+/* Travel photography: regional and country groups. */
+.photo-region{margin-top:30px;border-top:1px solid var(--line);padding-top:18px}.photo-region .travel-group{margin:0 0 16px;font-size:1.35rem}.photo-country{display:grid;grid-template-columns:145px minmax(0,1fr);align-items:start;gap:14px;margin:0 0 20px}.travel-country{font-size:.98rem;font-weight:600;line-height:1.5;margin:0;padding:5px 0;color:var(--muted)}.photo-country .travel-gallery{grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr))}.photo-country .travel-gallery img{object-fit:contain;background:rgba(127,127,127,.06)}@media(max-width:600px){.photo-country{display:block;margin-bottom:20px}.travel-country{margin-bottom:8px;padding:0}.photo-country .travel-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
