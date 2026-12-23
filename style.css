@@ -126,3 +126,49 @@
 
 /* Travel — selected photographs, separate reading pages */
 .journey-feature{position:relative;min-height:clamp(290px,40vw,480px);display:flex;align-items:center;overflow:hidden;background:#293630;border:0;color:#fff}.journey-slides,.journey-shade{position:absolute;inset:0}.journey-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease}.journey-slides img.active{opacity:1}.journey-shade{background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.18) 85%)}.journey-feature-copy{position:relative;padding-block:55px;z-index:1}.journey-feature-copy h2 span{color:#fff}.journey-feature-copy p{margin:18px 0 25px}.journey-link{display:inline-block;color:white;border:1px solid #fff;padding:11px 20px;text-decoration:none}.journey-link:hover{background:#fff;color:#161616}.journey-pause{position:absolute;bottom:15px;right:20px;z-index:2;background:#222b;color:white;border:1px solid #fff9;border-radius:50%;width:40px;height:40px;cursor:pointer}.travel-page{padding:60px 0}.travel-page .section-title{margin-top:42px}.travel-page h1{font-size:clamp(2rem,5vw,4rem);line-height:1.2}.travel-page .travel-lead{margin-top:18px;color:var(--muted)}.travel-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:22px}.travel-card{display:block;color:inherit;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:18px}.travel-card img{width:100%;height:180px;object-fit:cover;display:block;margin-bottom:12px}.travel-card h3{font-size:1.15rem;line-height:1.45}.travel-card:hover h3{text-decoration:underline}.travel-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:12px}.travel-gallery button{width:100%;display:block;cursor:zoom-in;border:0;padding:0;background:transparent}.travel-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.travel-group{margin:30px 0 14px;font-size:1.2rem}.travel-article{max-width:760px;margin:0 auto}.travel-article h1{margin:22px 0}.travel-article p{font-size:1.08rem;line-height:1.95;margin:0 0 1.3em;white-space:pre-wrap}.travel-article figure{margin:24px 0}.travel-article img{max-width:100%;height:auto;display:block;margin:auto}.museum-resource>img{max-width:160px;width:100%;height:auto;display:block;margin:0 0 15px}.travel-back{display:inline-block;margin-bottom:28px}.travel-original-notice{display:none}html[lang=en] .travel-original-notice{display:block;font-size:.92rem;color:var(--muted);margin:0 0 20px}@media(prefers-reduced-motion:reduce){.journey-slides img{transition:none}}@media(max-width:600px){.journey-feature-copy{padding-block:42px}.travel-page{padding-block:35px}.travel-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Compact home: author introduction, printed works and travel photographs. */
+#top.hero{grid-template-columns:minmax(0,1fr) clamp(130px,17vw,184px);max-width:940px;column-gap:clamp(24px,6vw,80px);min-height:0;padding-block:32px 38px;align-items:center}
+#top .hero-copy{min-width:0}
+#top h1{font-size:clamp(2.65rem,5.6vw,4.8rem);margin:0 0 16px;line-height:1.04}
+#top h1 span{font-size:.52em;line-height:1.14;margin-top:.18em;letter-spacing:-.045em}
+#top h1 span br{display:none}
+#top .intro{max-width:46ch;margin-bottom:16px;line-height:1.7}
+#top .hero-portrait{width:100%;margin:0;justify-self:end}
+#top .hero-portrait figcaption{font-size:.68rem;letter-spacing:0;padding:5px 0;line-height:1.4;overflow-wrap:anywhere}
+.writing-grid{gap:28px;padding-top:24px;align-items:start}
+.writing-grid .essay-book,.writing-grid .museum-resource{display:grid;grid-template-columns:minmax(0,108px) minmax(0,1fr);gap:18px;align-items:start}
+.writing-grid .museum-resource>img,.writing-grid .essay-book .book-cover img{display:block;width:100%;height:auto;max-height:160px;aspect-ratio:auto;object-fit:contain;object-position:top left;margin:0}
+.writing-grid h3{margin:5px 0 8px;line-height:1.35;font-size:clamp(1.05rem,2vw,1.35rem)}
+.writing-grid p{line-height:1.65;font-size:.95rem}
+.writing-grid .type-label{font-size:.75rem;letter-spacing:.07em}
+.writing-grid a{margin-top:8px;font-size:.9rem}
+.writing-grid article+article{padding-left:28px}
+#journeys.journey-feature{width:min(760px,calc(100% - 112px));height:auto;aspect-ratio:16/10;min-height:0;margin-inline:auto;align-items:flex-end;background:#252b28}
+#journeys .journey-slides img{object-fit:contain;object-position:center;filter:none;transform:none}
+#journeys .journey-shade{background:linear-gradient(0deg,rgba(0,0,0,.65) 0%,rgba(0,0,0,.26) 22%,transparent 48%);pointer-events:none}
+#journeys .journey-feature-copy{width:100%;margin:0;padding:18px 24px 20px;max-width:none}
+#journeys .journey-feature-copy h2{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.12;letter-spacing:-.03em}
+#journeys .journey-feature-copy p{margin:6px 0 8px;font-size:.9rem;line-height:1.35}
+#journeys .journey-link{padding:0 0 2px;border:0;border-bottom:1px solid currentColor;font-size:.88rem;background:transparent}
+#journeys .journey-link:hover{color:#fff;background:transparent;opacity:.8}
+#journeys .journey-pause{bottom:14px;right:14px;width:34px;height:34px}
+@media(max-width:900px){#journeys.journey-feature{width:min(760px,calc(100% - 64px))}}
+@media(max-width:620px){
+ #top.hero{grid-template-columns:minmax(0,1fr) minmax(76px,102px);gap:15px;padding-block:23px 26px}
+ #top h1{font-size:clamp(1.95rem,8vw,2.65rem);margin-bottom:10px}
+ #top h1 span{font-size:.55em;line-height:1.2}
+ #top .intro{font-size:.89rem;line-height:1.6;margin-bottom:10px}
+ #top .text-link{font-size:.83rem}
+ #top .hero-portrait figcaption{font-size:.55rem}
+ .writing-grid{gap:18px;padding-top:18px}
+ .writing-grid .essay-book,.writing-grid .museum-resource{grid-template-columns:82px minmax(0,1fr);gap:14px}
+ .writing-grid article+article{padding:18px 0 0}
+ .writing-grid p{font-size:.9rem;line-height:1.6}
+ #journeys.journey-feature{width:calc(100% - 36px);aspect-ratio:4/3}
+ #journeys .journey-feature-copy{padding:12px 14px 14px}
+ #journeys .journey-feature-copy h2{font-size:1.45rem}
+ #journeys .journey-feature-copy p{font-size:.78rem;margin:4px 0 5px}
+ #journeys .journey-link{font-size:.8rem}
+ #journeys .journey-pause{width:30px;height:30px;right:9px;bottom:9px}
+}
