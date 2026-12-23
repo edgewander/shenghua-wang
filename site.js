@@ -5,14 +5,14 @@
   const alts = images.map(el => el.alt);
   const languages = [...document.querySelectorAll('[data-lang]')];
   const originalTitle = document.title;
-  const detailTitle = document.querySelector('.detail-page h1');
+  const detailTitle = document.querySelector('h1[data-en]');
   function setLanguage(language) {
     const en = language === 'en';
     document.documentElement.lang = language;
     elements.forEach((el,i) => {if(en) el.textContent = el.dataset.en; else el.innerHTML = originals[i];});
     images.forEach((el,i) => {el.alt = en ? el.dataset.altEn : alts[i]});
     languages.forEach(el => el.setAttribute('aria-pressed',String(el.dataset.lang===language)));
-    document.title = detailTitle ? (en ? detailTitle.dataset.en + ' | Shenghua Wang' : originalTitle) : (en ? 'Shenghua Wang | 王胜华' : originalTitle);
+    document.title = detailTitle ? (en ? detailTitle.dataset.en + ' | Shenghua Wang' : originalTitle) : (en ? 'Shenghua Wang | Films, Prison Art & Journeys' : originalTitle);
     try {localStorage.setItem('wang-language',language)} catch (_) {}
   }
   languages.forEach(btn => btn.addEventListener('click',()=>setLanguage(btn.dataset.lang)));

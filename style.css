@@ -179,3 +179,9 @@
 /* Compact desktop navigation; keep the full-width border. */
 @media (min-width:1200px){.masthead{padding-inline:max(35px,calc((100vw - 1100px)/2))}}
 .travel-article figure .zoom{display:block;width:100%;border:0;padding:0;background:transparent;cursor:zoom-in}.travel-article figure .zoom img{width:auto;max-width:100%;height:auto}
+
+/* Mobile navigation and reading safeguards. */
+.masthead nav,.photo-country,.travel-card,.travel-article,.writing-grid article,.book-grid figure{min-width:0}.travel-article,.travel-card h3,.travel-country,.book-grid figcaption{overflow-wrap:anywhere}.masthead nav a:focus-visible{outline-offset:2px}.journey-slides img:not([src]){visibility:hidden}.journey-slides img.active{visibility:visible}
+@media(max-width:620px){.masthead nav{min-width:0;scrollbar-width:thin;padding-bottom:3px;scroll-padding-inline:6px}.masthead nav a{padding:7px 2px}.language button{min-height:38px;min-width:40px}.detail-gallery .zoom,.travel-gallery .zoom{min-width:0}.travel-page h1{overflow-wrap:anywhere}.lightbox-nav button{min-width:44px;min-height:44px}html{scroll-padding-top:128px}}
+@media(max-width:360px){.masthead .wordmark span{display:none}.masthead{gap:8px 12px}.wrap{width:calc(100% - 28px)}.section-title{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
