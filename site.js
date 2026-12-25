@@ -1,4 +1,12 @@
 (() => {
+  const header = document.querySelector('.masthead');
+  function syncScrollPadding() {
+    if (!header) return;
+    document.documentElement.style.scrollPaddingTop = Math.ceil(header.getBoundingClientRect().height) + 16 + 'px';
+  }
+  addEventListener('resize', syncScrollPadding);
+  if ('ResizeObserver' in window && header) new ResizeObserver(syncScrollPadding).observe(header);
+  syncScrollPadding();
   const elements = [...document.querySelectorAll('[data-en]')];
   // Translate text nodes in place; keep bilingual heading spans and their attributes.
   const originals = elements.map(el => {
@@ -18,11 +26,11 @@
     languages.forEach(el => el.setAttribute('aria-pressed',String(el.dataset.lang===language)));
     document.title = detailTitle ? (en ? detailTitle.dataset.en + ' | Shenghua Wang' : originalTitle) : (en ? 'Shenghua Wang | Films, Prison Art & Journeys' : originalTitle);
     try {localStorage.setItem('wang-language',language)} catch (_) {}
+    syncScrollPadding();
   }
   languages.forEach(btn => btn.addEventListener('click',()=>setLanguage(btn.dataset.lang)));
   try {if(localStorage.getItem('wang-language')==='en') setLanguage('en')} catch (_) {}
   // Mark the current homepage section without changing the URL or scroll position.
-  const header = document.querySelector('.masthead');
   const sectionLinks = [...document.querySelectorAll('.home-page .masthead nav a[href^="#"]')]
     .map(link => ({link, section: document.getElementById(link.hash.slice(1))}))
     .filter(item => item.section);
@@ -47,61 +55,84 @@
     updateSection();
   }
 
-  // Fetch the two original PDF parts on demand and report received bytes.
+  // Fetch the two original PDF parts on demand and show size / progress feedback.
   const pdfButtons=[...document.querySelectorAll('[data-pdf]')];
-  const pdfSize=31498998;
   let pdfPromise, controller;
   async function fetchPart(n, signal, report) {
     const response=await fetch('assets/prison-art-09-part'+n+'.bin',{signal});
     if(!response.ok) throw Error('PDF fetch failed');
-    if(!response.body){const part=await response.arrayBuffer();report(part.byteLength);return new Blob([part]);}
+    const declared=Number(response.headers.get('content-length'))||0;
+    report(0,declared);
+    if(!response.body){const part=await response.arrayBuffer();report(part.byteLength,0);return new Blob([part]);}
     const reader=response.body.getReader(), chunks=[];
     while(true) {
       const {value,done}=await reader.read();
       if(done) break;
       chunks.push(value);
-      report(value.byteLength);
+      report(value.byteLength,0);
     }
     return new Blob(chunks);
   }
   function loadPdf(onProgress){
     if(!pdfPromise){
       controller=new AbortController();
-      let received=0;
-      const report=bytes=>{received+=bytes;onProgress(Math.min(100,Math.floor(received/pdfSize*100)))};
-      pdfPromise=Promise.all([1,2].map(n=>fetchPart(n,controller.signal,report))).then(parts=>{
+      let received=0, total=0;
+      const report=(bytes,declared)=>{received+=bytes;total+=declared;onProgress(received,total)};
+      pdfPromise=Promise.all([1,2].map(n=>fetchPart(n,controller.signal,report))).then(async parts=>{
         const file=new Blob(parts,{type:'application/pdf'});
-        if(file.size!==pdfSize)throw Error('PDF length mismatch');
-        return URL.createObjectURL(file);
+        const signature=await file.slice(0,5).text();
+        if(file.size<1024 || signature!=='%PDF-') throw Error('PDF integrity check failed');
+        return {url:URL.createObjectURL(file),size:file.size};
       }).catch(err=>{controller.abort();pdfPromise=null;throw err});
     }
     return pdfPromise;
+  }
+  function progressText(en,received,total){
+    const mb=(received/1048576).toFixed(1);
+    if(!total) return en?'Loading original PDF · '+mb+' MB…':'正在加载原始 PDF · '+mb+' MB…';
+    const pct=Math.min(100,Math.floor(received/total*100));
+    return en
+      ? 'Loading original PDF · '+mb+' / '+(total/1048576).toFixed(1)+' MB · '+pct+'%'
+      : '正在加载原始 PDF · '+mb+' / '+(total/1048576).toFixed(1)+' MB · '+pct+'%';
   }
   pdfButtons.forEach(btn=>btn.addEventListener('click',async()=>{
     const en=()=>document.documentElement.lang==='en';
     const read=btn.dataset.pdf==='read';
     const win=read?window.open('about:blank','_blank'):null;
+    let winEls=null;
+    try{
+      if(win&&!win.closed){
+        const doc=win.document;
+        doc.open();
+        doc.write('<!doctype html><html lang="'+(en()?'en':'zh-CN')+'"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+(en()?'Loading PDF':'正在加载 PDF')+'</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#efeee8;color:#1d211e;font:16px/1.7 system-ui,sans-serif}div{padding:24px;text-align:center;max-width:36ch}progress{display:block;width:min(260px,70vw);height:8px;margin:16px auto 0;accent-color:#316047}</style><body><div><p id="msg">'+(en()?'Preparing the original PDF…':'正在准备原始 PDF…')+'</p><progress id="bar" max="100"></progress></div></body></html>');
+        doc.close();
+        winEls={msg:doc.getElementById('msg'),bar:doc.getElementById('bar')};
+      }
+    }catch (_) { winEls=null; }
     let status=btn.parentElement.querySelector('.pdf-status');
     if(!status){status=document.createElement('span');status.className='pdf-status';status.setAttribute('role','status');btn.parentElement.append(status)}
     const progress=document.createElement('progress');
-    progress.max=100;progress.value=0;
+    progress.max=100;
     progress.setAttribute('aria-label','PDF 下载进度 / PDF download progress');
     const label=document.createElement('span');
     status.replaceChildren(label,progress);
-    let last=-1;
-    const update=percent=>{
-      if(percent===last)return;
-      last=percent;progress.value=percent;
-      label.textContent=en()?'Loading original PDF (31.5 MB) · '+percent+'%':'正在加载原始 PDF（31.5 MB）· '+percent+'%';
+    let last='';
+    const update=(received,total)=>{
+      const text=progressText(en(),received,total);
+      if(text===last)return;
+      last=text;label.textContent=text;
+      if(total){progress.value=Math.min(100,Math.floor(received/total*100))}else{progress.removeAttribute('value')}
+      if(winEls){try{winEls.msg.textContent=text;if(total)winEls.bar.value=Math.min(100,Math.floor(received/total*100));else winEls.bar.removeAttribute('value')}catch (_){}}
     };
-    update(0);
+    update(0,0);
     pdfButtons.forEach(b=>b.disabled=true);
     try{
-      const url=await loadPdf(update);
+      const {url}=await loadPdf(update);
       if(win&&!win.closed){win.location.replace(url);status.textContent='';}
       else{const a=document.createElement('a');a.href=url;a.download='狱望Ⅸ.pdf';document.body.appendChild(a);a.click();a.remove();status.textContent=en()?'PDF ready.':'PDF 已准备好。';}
     }catch(err){
-      if(win&&!win.closed)win.close();
+      if(winEls){try{winEls.msg.textContent=en()?'Unable to load PDF. Please close this tab and try again.':'PDF 加载失败，请关闭此页后重试。';winEls.bar.remove()}catch (_){}}
+      else if(win&&!win.closed)win.close();
       status.textContent=en()?'Unable to load PDF. Please try again.':'PDF 加载失败，请重试。';
     }finally{pdfButtons.forEach(b=>b.disabled=false)}
   }));

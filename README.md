@@ -1,15 +1,24 @@
 # 王胜华个人网站 / Shenghua Wang
 
-纯静态中英双语个人作品档案。无需构建依赖。dist/ 中的文件可直接用 GitHub Pages 发布。
+纯静态中英双语个人作品档案，无需构建依赖。域名 `shenghua.prison-art.cn`。
 
 ## GitHub Pages 部署
-新建独立的公开仓库（建议 shenghua-wang），不覆盖现有项目。将 dist/ 中的所有文件（含 .nojekyll 和 assets 目录）上传到 main 分支的根目录。在 Settings → Pages 中选择 Deploy from a branch、main、/(root)，保存后等待 GitHub 的部署完成。
 
-## 内容
-- 七部纪录片完整简介，六张原始海报；《迷尘》待补海报与单片链接。英文片名与年份参考用户提供的资料和海报。
-- 《狱望》九期封面，第十期待续；第九期目录、精选内页及用户授权免费分享的完整原始 PDF。其他八期尚未开放下载。
-- 《狭路相逢》与为朋友制作的四本书。没有标注未经确认的出版时间。
-- 世界监狱建筑图鉴 2027 台历封面与十二个月内页，不含此前设计样稿。
-- 四个独立项目链接、两个公众号二维码、原始狱望 Logo。
-- 未提供旅行照片时不使用虚构图像，放映/收藏及获奖信息待用户核实。
-- PDF 下载通过浏览器按需合并两个原始文件分片，字节与用户上传文件完全一致（SHA-256: 16e5837069c749a7628585b7efca152e63312495f13cb8d945c20e3b9ccd9f4b）。合并不改变内容、不重排字体。新版只在点击阅读或下载时获取 31.5 MB。
+仓库根目录直接部署：将文件（含 `CNAME`、`.nojekyll`、`assets/`）放在 `main` 分支根目录，在 Settings → Pages 中选择 Deploy from a branch、main、`/(root)`。`CNAME` 内容为 `shenghua.prison-art.cn`。修改建议走独立分支 → PR → 合并 `main`，等待 Pages 构建完成。
+
+## 内容结构
+
+- `index.html`：首页，含 7 部纪录片简介（6 张海报，《迷尘》待补海报）、《狱望》九期档案、2027 台历、狱望周边、4 个独立项目、2 个公众号二维码及关于我；不设 YouTube 链接或播放入口，保留 CathayPlay 等其他平台链接。
+- `magazine-09.html`：《狱望》第九期目录、精选内页与免费电子版。
+- `calendar-2027.html`：世界监狱建筑图鉴 2027 台历封面与 12 个月内页。
+- `journeys.html` 与 10 个 `travel-*.html`：旅行摄影图集与原创游记（英文模式保留中文原文并附提示）。
+- `style.css`、`site.js`、`journey.js`：样式、中英切换 / 导航高亮 / PDF 加载 / 灯箱、行旅视频背景控制。
+
+## 双语与元数据
+
+- 中英切换通过 `data-en` / `data-alt-en` 属性与 `site.js` 实现，语言偏好保存在 `localStorage`。
+- 各页均含 `title`、`description`、canonical、Open Graph 与结构化数据（JSON-LD）；`sitemap.xml` 与 `robots.txt` 已配置。
+
+## PDF 电子版
+
+《狱望》第九期原始 PDF 按 31.5 MB 拆分为 `assets/prison-art-09-part1.bin` 与 `part2.bin`，仅在点击「阅读」或「下载」时由浏览器按需合并，字节与原文件完全一致（SHA-256: 16e5837069c749a7628585b7efca152e63312495f13cb8d945c20e3b9ccd9f4b），合并不改变内容、不重排字体。加载过程显示体积与进度提示，并按 PDF 文件头与 blob 实际大小校验完整性；替换 PDF 分片时无需修改脚本常量。
