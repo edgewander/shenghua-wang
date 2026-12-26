@@ -466,3 +466,18 @@ html[lang=en] [data-en] > span[lang=en] {display:none!important}
 @media(max-width:620px) {
   .issue-toc-section li { font-size:.9rem;gap:10px }
 }
+
+/* Long-form filmmaker's notes with inline images and poems. */
+.film-notes h3 { font-size:1.12rem;font-weight:600;color:var(--green);margin:30px 0 10px }
+.film-notes .notes-byline, .film-notes .notes-date, .film-notes .notes-epigraph {
+  font-size:.85rem;color:var(--muted);margin:0 0 14px;line-height:1.7
+}
+.film-notes .notes-epigraph { font-style:italic;margin-bottom:24px }
+.film-notes blockquote {
+  margin:0 0 22px;padding:4px 0 4px 18px;border-left:2px solid var(--line);
+  font-size:.98rem;line-height:2
+}
+.film-notes figure { margin:26px 0 }
+.film-notes figure img { display:block;max-width:100%;height:auto }
+.film-notes figcaption { font-size:.85rem;color:var(--muted);margin-top:6px }
+.film-notes .notes-lang { font-size:.85rem;color:var(--muted);font-style:italic;margin:0 0 20px }
