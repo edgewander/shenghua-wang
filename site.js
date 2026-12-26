@@ -7,29 +7,6 @@
   addEventListener('resize', syncScrollPadding);
   if ('ResizeObserver' in window && header) new ResizeObserver(syncScrollPadding).observe(header);
   syncScrollPadding();
-  const elements = [...document.querySelectorAll('[data-en]')];
-  // Translate text nodes in place; keep bilingual heading spans and their attributes.
-  const originals = elements.map(el => {
-    const node = [...el.childNodes].find(n => n.nodeType === Node.TEXT_NODE && n.textContent.trim());
-    return {node, text: node?.textContent};
-  });
-  const images = [...document.querySelectorAll('[data-alt-en]')];
-  const alts = images.map(el => el.alt);
-  const languages = [...document.querySelectorAll('[data-lang]')];
-  const originalTitle = document.title;
-  const detailTitle = document.querySelector('h1[data-en]');
-  function setLanguage(language) {
-    const en = language === 'en';
-    document.documentElement.lang = language;
-    elements.forEach((el,i) => {const {node,text}=originals[i]; if(node) node.textContent=en?el.dataset.en:text;});
-    images.forEach((el,i) => {el.alt = en ? el.dataset.altEn : alts[i]});
-    languages.forEach(el => el.setAttribute('aria-pressed',String(el.dataset.lang===language)));
-    document.title = detailTitle ? (en ? detailTitle.dataset.en + ' | Shenghua Wang' : originalTitle) : (en ? 'Shenghua Wang | Films, Prison Art & Journeys' : originalTitle);
-    try {localStorage.setItem('wang-language',language)} catch (_) {}
-    syncScrollPadding();
-  }
-  languages.forEach(btn => btn.addEventListener('click',()=>setLanguage(btn.dataset.lang)));
-  try {if(localStorage.getItem('wang-language')==='en') setLanguage('en')} catch (_) {}
   // Mark the current homepage section without changing the URL or scroll position.
   const sectionLinks = [...document.querySelectorAll('.home-page .masthead nav a[href^="#"]')]
     .map(link => ({link, section: document.getElementById(link.hash.slice(1))}))

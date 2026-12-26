@@ -1,59 +1,351 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://shenghua.prison-art.cn/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/"/>
   </url>
   <url>
-    <loc>https://shenghua.prison-art.cn/journeys.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://shenghua.prison-art.cn/en/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/films/bridges-burned.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/bridges-burned.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/bridges-burned.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/films/bridges-burned.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/bridges-burned.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/bridges-burned.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/films/sick-dust.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/sick-dust.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/sick-dust.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/films/sick-dust.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/sick-dust.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/sick-dust.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/films/nostalgia.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/nostalgia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/nostalgia.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/films/nostalgia.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/nostalgia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/nostalgia.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/films/wild-rose-on-the-road.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/wild-rose-on-the-road.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/wild-rose-on-the-road.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/films/wild-rose-on-the-road.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/wild-rose-on-the-road.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/wild-rose-on-the-road.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/films/cross-road.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/cross-road.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/cross-road.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/films/cross-road.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/cross-road.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/cross-road.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/films/farewell-1988.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/farewell-1988.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/farewell-1988.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/films/farewell-1988.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/farewell-1988.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/farewell-1988.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/films/ashes-of-time.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/ashes-of-time.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/ashes-of-time.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/films/ashes-of-time.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/films/ashes-of-time.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/films/ashes-of-time.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/magazine-01.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-01.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-01.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/magazine-01.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-01.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-01.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/magazine-02.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-02.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-02.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/magazine-02.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-02.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-02.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/magazine-03.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-03.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-03.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/magazine-03.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-03.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-03.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/magazine-04.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-04.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-04.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/magazine-04.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-04.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-04.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/magazine-05.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-05.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-05.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/magazine-05.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-05.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-05.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/magazine-06.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-06.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-06.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/magazine-06.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-06.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-06.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/magazine-07.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-07.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-07.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/magazine-07.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-07.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-07.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/magazine-08.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-08.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-08.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/magazine-08.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-08.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-08.html"/>
   </url>
   <url>
     <loc>https://shenghua.prison-art.cn/magazine-09.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-09.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-09.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/magazine-09.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/magazine-09.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/magazine-09.html"/>
   </url>
   <url>
     <loc>https://shenghua.prison-art.cn/calendar-2027.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/calendar-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/calendar-2027.html"/>
   </url>
   <url>
-    <loc>https://shenghua.prison-art.cn/travel-fukuoka.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://shenghua.prison-art.cn/en/calendar-2027.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/calendar-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/calendar-2027.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/journeys.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/journeys.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/journeys.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/journeys.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/journeys.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/journeys.html"/>
   </url>
   <url>
     <loc>https://shenghua.prison-art.cn/travel-cuba.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-cuba.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-cuba.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/travel-cuba.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-cuba.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-cuba.html"/>
   </url>
   <url>
     <loc>https://shenghua.prison-art.cn/travel-ecuador.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-ecuador.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-ecuador.html"/>
   </url>
   <url>
-    <loc>https://shenghua.prison-art.cn/travel-russia.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://shenghua.prison-art.cn/en/travel-ecuador.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-ecuador.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-ecuador.html"/>
   </url>
   <url>
-    <loc>https://shenghua.prison-art.cn/travel-maqu.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://shenghua.prison-art.cn/travel-fukuoka.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-fukuoka.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-fukuoka.html"/>
   </url>
   <url>
-    <loc>https://shenghua.prison-art.cn/travel-old-life.html</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://shenghua.prison-art.cn/travel-pakistan.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://shenghua.prison-art.cn/en/travel-fukuoka.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-fukuoka.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-fukuoka.html"/>
   </url>
   <url>
     <loc>https://shenghua.prison-art.cn/travel-iran.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-iran.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-iran.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/travel-iran.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-iran.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-iran.html"/>
   </url>
   <url>
     <loc>https://shenghua.prison-art.cn/travel-iraq.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-iraq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-iraq.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/travel-iraq.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-iraq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-iraq.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/travel-maqu.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-maqu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-maqu.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/travel-maqu.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-maqu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-maqu.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/travel-old-life.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-old-life.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-old-life.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/travel-old-life.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-old-life.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-old-life.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/travel-pakistan.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-pakistan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-pakistan.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/travel-pakistan.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-pakistan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-pakistan.html"/>
   </url>
   <url>
     <loc>https://shenghua.prison-art.cn/travel-people.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-people.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-people.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/travel-people.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-people.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-people.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/travel-russia.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-russia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-russia.html"/>
+  </url>
+  <url>
+    <loc>https://shenghua.prison-art.cn/en/travel-russia.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shenghua.prison-art.cn/travel-russia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shenghua.prison-art.cn/en/travel-russia.html"/>
   </url>
 </urlset>
