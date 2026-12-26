@@ -1,0 +1,584 @@
+{
+  "site": {
+    "domain": "https://shenghua.prison-art.cn",
+    "authorZh": "王胜华",
+    "authorEn": "Shenghua Wang",
+    "siteNameZh": "王胜华 | Shenghua Wang",
+    "siteNameEn": "Shenghua Wang",
+    "introZh": "野生监狱研究员，爱旅行，偶尔拍纪录片，出生于山西，现居陕西。",
+    "introEn": "A self-taught prison researcher, keen traveler and occasional documentary filmmaker. Born in Shanxi, based in Shaanxi."
+  },
+  "films": [
+    {
+      "slug": "bridges-burned",
+      "titleZh": "我的希望在路上",
+      "titleEn": "Bridges Burned",
+      "originalTitle": "Bridges Burned",
+      "year": "2016",
+      "durationZh": "86 分钟",
+      "durationEn": "86 min",
+      "genreZh": "纪录片",
+      "genreEn": "Documentary",
+      "directorZh": "王胜华",
+      "directorEn": "Wang Shenghua",
+      "creditZh": "庄瑞杰 摄影",
+      "creditEn": "Cinematography: Zhuang Ruijie",
+      "publiclyAvailable": true,
+      "poster": "assets/bridges-burned.webp",
+      "posterAltZh": "《我的希望在路上》海报",
+      "posterAltEn": "Bridges Burned poster",
+      "posterWidth": 1365,
+      "posterHeight": 2047,
+      "synopsisZh": [
+        "2010年秋，诗人小招带着自己在打印店打印的诗集全国巡游，走访诗友，征集评论，为正式出版诗集做准备。一路风风火火、踌躇满志。摄影师庄瑞杰半路到广东跟拍。记录了他广州、深圳、成都、陕西山阳、华山、终南山、西安再回到北京的行程。"
+      ],
+      "synopsisEn": [
+        "In the autumn of 2010, poet Xiao Zhao set out across China with copies of his poetry collection printed at a local print shop, visiting fellow poets and collecting reviews in preparation for its formal publication. He travelled with energy and great expectations. Cinematographer Zhuang Ruijie joined him in Guangdong, documenting his journey through Guangzhou, Shenzhen, Chengdu, Shanyang in Shaanxi, Mount Hua, the Zhongnan Mountains and Xi’an, before returning to Beijing."
+      ],
+      "stills": [],
+      "notesZh": [],
+      "notesEn": []
+    },
+    {
+      "slug": "sick-dust",
+      "titleZh": "迷尘",
+      "titleEn": "Sick Dust",
+      "originalTitle": "Sick Dust",
+      "year": "2017",
+      "durationZh": "86 分钟",
+      "durationEn": "86 min",
+      "genreZh": "纪录片",
+      "genreEn": "Documentary",
+      "directorZh": "王胜华",
+      "directorEn": "Wang Shenghua",
+      "creditZh": null,
+      "creditEn": null,
+      "publiclyAvailable": true,
+      "poster": null,
+      "posterAltZh": null,
+      "posterAltEn": "",
+      "posterWidth": null,
+      "posterHeight": null,
+      "synopsisZh": [
+        "我的家乡在北方一个落后农村，那里没什么资源，大家为了生计艰难的挣扎着，过的很粗糙。",
+        "贾华平是我的发小，小名老贲，初中毕业没有继续读书，18岁那年和其他两个发小因抢劫坐牢，服刑四年多。我们在不同的地方上了四年学。",
+        "出狱后，贾华平混过社会，开过小煤窑、放过高利贷，做过养殖等，结婚生子，当了村里的副村长。现在他重操旧业，放高利贷为生，跟所谓的社会人保持若即若离的关系。",
+        "贾华平健谈练达，八面玲珑。除了打理自己的生意，还常帮别人调解大大小小的事。于是我跟着贾华平，观察村里人的各种生活状态。"
+      ],
+      "synopsisEn": [
+        "My hometown is an underdeveloped village in northern China, with few resources. People struggle to make a living and life is rough.",
+        "Jia Huaping, nicknamed Lao Ben, is a childhood friend of mine. He left school after junior high. At eighteen, he and two other childhood friends were imprisoned for robbery, serving more than four years. We spent four years studying in different places.",
+        "After his release, Jia Huaping moved in street circles, ran a small coal mine, lent money at high interest, raised livestock, married and had children, and became deputy head of the village. He has now returned to his former trade, making a living lending money at high interest while maintaining an on-and-off relationship with people in the so-called underworld.",
+        "Jia Huaping is talkative, worldly and adept at dealing with people. In addition to tending his business, he often mediates disputes of all kinds. I followed him to observe the different ways people in the village live."
+      ],
+      "stills": [],
+      "notesZh": [],
+      "notesEn": []
+    },
+    {
+      "slug": "nostalgia",
+      "titleZh": "还乡",
+      "titleEn": "Nostalgia",
+      "originalTitle": "Nostalgia",
+      "year": "2019",
+      "durationZh": "80 分钟",
+      "durationEn": "80 min",
+      "genreZh": "纪录片",
+      "genreEn": "Documentary",
+      "directorZh": "王胜华",
+      "directorEn": "Wang Shenghua",
+      "creditZh": "王胜华、曾德旷 联合制作",
+      "creditEn": "Co-produced by Wang Shenghua and Zeng Dekuang",
+      "publiclyAvailable": true,
+      "poster": "assets/nonstalgia.webp",
+      "posterAltZh": "《还乡》海报",
+      "posterAltEn": "Nostalgia poster",
+      "posterWidth": 581,
+      "posterHeight": 789,
+      "synopsisZh": [
+        "2019年的三四月份，我跟曾德旷转了20来天，从他挚友秦勇服刑的重庆万州三合监狱开始，去了几个他居住时间比较长的地方，分别有他儿时生活的湖南武冈的山村、少年时期生活的宁乡市、毕业后蛰居多年搞创作的重庆忠县县城以及忠县黄金镇的大岭山上、他妻女现在居住的凤凰古城等。老朋友何路也一起转了十天，德旷称之为还乡之旅。"
+      ],
+      "synopsisEn": [
+        "In March and April 2019, I travelled with Zeng Dekuang for some twenty days. Starting at Sanhe Prison in Wanzhou, Chongqing, where his close friend Qin Yong was imprisoned, we visited places where he had lived for extended periods: the mountain village in Wugang, Hunan, where he spent his childhood; Ningxiang, where he grew up as a teenager; the county seat of Zhongxian, Chongqing, and Daling Mountain in its Huangjin township, where he lived in seclusion and created work for years after graduation; and the ancient town of Fenghuang, where his wife and daughter now live. Our old friend He Lu joined us for ten days. Dekuang called it a journey home."
+      ],
+      "stills": [],
+      "notesZh": [],
+      "notesEn": []
+    },
+    {
+      "slug": "wild-rose-on-the-road",
+      "titleZh": "路上的情花花",
+      "titleEn": "Wild Rose On the Road",
+      "originalTitle": "Wild Rose On the Road",
+      "year": "2020",
+      "durationZh": "94 分钟",
+      "durationEn": "94 min",
+      "genreZh": "纪录片",
+      "genreEn": "Documentary",
+      "directorZh": "王胜华",
+      "directorEn": "Wang Shenghua",
+      "creditZh": null,
+      "creditEn": null,
+      "publiclyAvailable": true,
+      "poster": "assets/wild-rose.webp",
+      "posterAltZh": "《路上的情花花》海报",
+      "posterAltEn": "Wild Rose On the Road poster",
+      "posterWidth": 1591,
+      "posterHeight": 2048,
+      "synopsisZh": [
+        "何路和情花花是一对诗人情侣，何路年过六旬，沉迷酒乡，性情很慢。情花花对何路百般呵护。何路提议去尼泊尔旅行，情花花和女儿还没有护照，三人从南方回到黄土高坡给情花花和女儿办护照。一路上，意外不断。"
+      ],
+      "synopsisEn": [
+        "He Lu and Qing Huahua are a couple of poets. He Lu, in his sixties, is fond of drink and takes life slowly; Qing Huahua cares for him tenderly. When He Lu proposes a trip to Nepal, Qing Huahua and her daughter do not yet have passports. The three travel from southern China back to the Loess Plateau to apply for them. Unexpected events keep unfolding along the way."
+      ],
+      "stills": [],
+      "notesZh": [],
+      "notesEn": []
+    },
+    {
+      "slug": "cross-road",
+      "titleZh": "十字道",
+      "titleEn": "Cross Road",
+      "originalTitle": "Cross Road",
+      "year": "2020",
+      "durationZh": "57 分钟",
+      "durationEn": "57 min",
+      "genreZh": "纪录片",
+      "genreEn": "Documentary",
+      "directorZh": "王胜华",
+      "directorEn": "Wang Shenghua",
+      "creditZh": null,
+      "creditEn": null,
+      "publiclyAvailable": true,
+      "poster": "assets/cross-road.webp",
+      "posterAltZh": "《十字道》海报",
+      "posterAltEn": "Cross Road poster",
+      "posterWidth": 1460,
+      "posterHeight": 820,
+      "synopsisZh": [
+        "十字道是京西山的一废村，酷爱旅行的诗人阿坚和他的老搭档孙民至少去过几十次。2019年4月阿坚孙民带我和诗人曾德旷一起爬十字道。我们在山坡上给故去的朋友小招垒了个塔。第二天下山的路上，曾德旷执拗的在荒僻的路边、废村、山沟展示印有自己诗歌主张的横幅以及煞有介事的“演出”。"
+      ],
+      "synopsisEn": [
+        "Shizidao is an abandoned village in the hills west of Beijing. The travel-loving poet A Jian and his longtime companion Sun Min have been there dozens of times. In April 2019, they took me and poet Zeng Dekuang hiking to Shizidao. On the hillside we piled up a small tower of stones for our late friend Xiao Zhao. On the way down the next day, Zeng Dekuang stubbornly displayed banners printed with his poetic ideas along remote roads, in abandoned villages and ravines, staging a series of very earnest “performances.”"
+      ],
+      "stills": [],
+      "notesZh": [],
+      "notesEn": []
+    },
+    {
+      "slug": "farewell-1988",
+      "titleZh": "告别1988",
+      "titleEn": "Farewell 1988",
+      "originalTitle": "Farewell 1988",
+      "year": "2021",
+      "durationZh": "103 分钟",
+      "durationEn": "103 min",
+      "genreZh": "纪录片",
+      "genreEn": "Documentary",
+      "directorZh": "王胜华",
+      "directorEn": "Wang Shenghua",
+      "creditZh": null,
+      "creditEn": null,
+      "publiclyAvailable": true,
+      "poster": "assets/farewell-1988.webp",
+      "posterAltZh": "《告别1988》海报",
+      "posterAltEn": "Farewell 1988 poster",
+      "posterWidth": 1890,
+      "posterHeight": 1063,
+      "synopsisZh": [
+        "2021年9月30号，音乐人赵已然病故，结束了他传奇的一生。他热烈地活过，使劲爱过，给大家带来不少音乐和欢乐。",
+        "晚年的赵已然被病痛折磨，离群索居，甚少见人。《告别1988》记录了他2017年到2020年在京郊农村的生活点点滴滴，观众得以一窥舞台之下的赵老大，他的病痛、他的坚守与拒绝，他的思考以及遗憾。"
+      ],
+      "synopsisEn": [
+        "On 30 September 2021, musician Zhao Yiran died of illness, bringing his legendary life to an end. He lived passionately, loved fiercely and brought people a great deal of music and joy.",
+        "In his later years, Zhao Yiran suffered from illness, lived apart from society and rarely saw people. Farewell 1988 records small moments of his life in a village near Beijing between 2017 and 2020, offering a glimpse of Zhao offstage: his pain, what he held on to and refused, his reflections and regrets."
+      ],
+      "stills": [],
+      "notesZh": [],
+      "notesEn": []
+    },
+    {
+      "slug": "ashes-of-time",
+      "titleZh": "寻找鲜娅",
+      "titleEn": "Ashes of Time",
+      "originalTitle": "Ashes of Time",
+      "year": "2024",
+      "durationZh": "60 分钟",
+      "durationEn": "60 min",
+      "genreZh": "纪录片",
+      "genreEn": "Documentary",
+      "directorZh": "王胜华",
+      "directorEn": "Wang Shenghua",
+      "creditZh": null,
+      "creditEn": null,
+      "publiclyAvailable": true,
+      "poster": "assets/ashes-of-time.webp",
+      "posterAltZh": "《寻找鲜娅》海报",
+      "posterAltEn": "Ashes of Time poster",
+      "posterWidth": 590,
+      "posterHeight": 880,
+      "synopsisZh": [
+        "鲜娅，60后川籍女诗人，诗风想象力奇特。北漂多年，在香山，靠卖红叶、矿泉水等维持生计，后辗转在十三陵、宋庄等地。2012年，被关进四川某精神病院。13年、14年出来一段时间，曾更新博客，后关闭博客，再无音讯。",
+        "2020年我想到鲜娅的时候，发现她虽然曾经活跃在网络上，但可搜索的痕迹却寥寥可数。",
+        "本片记录了2021年到2023年我先后与七八位朋友，三次入川寻找鲜娅的过程。"
+      ],
+      "synopsisEn": [
+        "Xian Ya, a Sichuan-born woman poet born in the 1960s, writes with a distinctive imagination. She spent many years in Beijing, selling autumn leaves and bottled water in the Fragrant Hills to make ends meet, and later moving between the Ming Tombs area, Songzhuang and other places. In 2012, she was confined to a psychiatric hospital in Sichuan. For a period in 2013 and 2014 she was out and updated her blog. She later closed it, and there was no further news.",
+        "When I thought of Xian Ya in 2020, I found that although she had once been active online, very few searchable traces remained.",
+        "The film documents three journeys to Sichuan between 2021 and 2023, when I went with seven or eight friends in search of Xian Ya."
+      ],
+      "stills": [],
+      "notesZh": [],
+      "notesEn": []
+    }
+  ],
+  "issues": [
+    {
+      "number": 1,
+      "labelZh": "创刊号",
+      "labelEn": "Inaugural issue",
+      "date": "2021.05",
+      "cover": "assets/prison-art-01.webp",
+      "coverWidth": 1447,
+      "coverHeight": 2048,
+      "themeZh": null,
+      "themeEn": null,
+      "contentsZh": [],
+      "contentsEn": [],
+      "pages": [],
+      "pdf": null,
+      "contentsPages": [],
+      "contentsTextZh": [],
+      "contentsTextEn": []
+    },
+    {
+      "number": 2,
+      "labelZh": "第二期",
+      "labelEn": "Issue II",
+      "date": "2021.07",
+      "cover": "assets/prison-art-02.webp",
+      "coverWidth": 1447,
+      "coverHeight": 2048,
+      "themeZh": null,
+      "themeEn": null,
+      "contentsZh": [],
+      "contentsEn": [],
+      "pages": [],
+      "pdf": null,
+      "contentsPages": [],
+      "contentsTextZh": [],
+      "contentsTextEn": []
+    },
+    {
+      "number": 3,
+      "labelZh": "第三期",
+      "labelEn": "Issue III",
+      "date": "2021.09",
+      "cover": "assets/prison-art-03.webp",
+      "coverWidth": 594,
+      "coverHeight": 840,
+      "themeZh": null,
+      "themeEn": null,
+      "contentsZh": [],
+      "contentsEn": [],
+      "pages": [],
+      "pdf": null,
+      "contentsPages": [],
+      "contentsTextZh": [],
+      "contentsTextEn": []
+    },
+    {
+      "number": 4,
+      "labelZh": "第四期",
+      "labelEn": "Issue IV",
+      "date": "2022.02",
+      "cover": "assets/prison-art-04.webp",
+      "coverWidth": 560,
+      "coverHeight": 790,
+      "themeZh": null,
+      "themeEn": null,
+      "contentsZh": [],
+      "contentsEn": [],
+      "pages": [],
+      "pdf": null,
+      "contentsPages": [],
+      "contentsTextZh": [],
+      "contentsTextEn": []
+    },
+    {
+      "number": 5,
+      "labelZh": "第五期",
+      "labelEn": "Issue V",
+      "date": "2022.05",
+      "cover": "assets/prison-art-05.webp",
+      "coverWidth": 1447,
+      "coverHeight": 2048,
+      "themeZh": null,
+      "themeEn": null,
+      "contentsZh": [],
+      "contentsEn": [],
+      "pages": [],
+      "pdf": null,
+      "contentsPages": [],
+      "contentsTextZh": [],
+      "contentsTextEn": []
+    },
+    {
+      "number": 6,
+      "labelZh": "第六期",
+      "labelEn": "Issue VI",
+      "date": "2023.02",
+      "cover": "assets/prison-art-06.webp",
+      "coverWidth": 1448,
+      "coverHeight": 2048,
+      "themeZh": null,
+      "themeEn": null,
+      "contentsZh": [],
+      "contentsEn": [],
+      "pages": [],
+      "pdf": null,
+      "contentsPages": [],
+      "contentsTextZh": [],
+      "contentsTextEn": []
+    },
+    {
+      "number": 7,
+      "labelZh": "第七期",
+      "labelEn": "Issue VII",
+      "date": "2024",
+      "cover": "assets/prison-art-07.webp",
+      "coverWidth": 1447,
+      "coverHeight": 2048,
+      "themeZh": null,
+      "themeEn": null,
+      "contentsZh": [],
+      "contentsEn": [],
+      "pages": [],
+      "pdf": null,
+      "contentsPages": [],
+      "contentsTextZh": [],
+      "contentsTextEn": []
+    },
+    {
+      "number": 8,
+      "labelZh": "第八期",
+      "labelEn": "Issue VIII",
+      "date": null,
+      "cover": "assets/prison-art-08.webp",
+      "coverWidth": 1447,
+      "coverHeight": 2048,
+      "themeZh": null,
+      "themeEn": null,
+      "contentsZh": [],
+      "contentsEn": [],
+      "pages": [],
+      "pdf": null,
+      "contentsPages": [],
+      "contentsTextZh": [],
+      "contentsTextEn": []
+    },
+    {
+      "number": 9,
+      "labelZh": "第九期",
+      "labelEn": "Issue IX",
+      "date": "2026",
+      "cover": "assets/prison-art-09.webp",
+      "coverWidth": 1447,
+      "coverHeight": 2048,
+      "themeZh": "专题：惩罚与救赎——基督教与监狱关系史。另有监狱文学、绘画、摄影与世界监狱人口简报等内容。",
+      "themeEn": "Special feature: Punishment and Redemption — Christianity and prisons. The issue also includes prison literature, art, photography and a study of global prison populations.",
+      "contentsZh": [],
+      "contentsEn": [],
+      "pages": [
+        {
+          "src": "assets/issue-09-p002.jpg",
+          "captionZh": "目录（一）",
+          "captionEn": "Contents I",
+          "width": 1041,
+          "height": 1461
+        },
+        {
+          "src": "assets/issue-09-p003.jpg",
+          "captionZh": "目录（二）",
+          "captionEn": "Contents II",
+          "width": 1041,
+          "height": 1461
+        },
+        {
+          "src": "assets/issue-09-p004.jpg",
+          "captionZh": "世界监狱人口简报2.0",
+          "captionEn": "World prison population report 2.0",
+          "width": 1041,
+          "height": 1461
+        },
+        {
+          "src": "assets/issue-09-p019.jpg",
+          "captionZh": "惩罚与救赎",
+          "captionEn": "Punishment and Redemption",
+          "width": 1041,
+          "height": 1461
+        },
+        {
+          "src": "assets/issue-09-p054.jpg",
+          "captionZh": "严培明的囚犯肖像",
+          "captionEn": "Yan Pei-Ming’s portraits of prisoners",
+          "width": 1041,
+          "height": 1461
+        },
+        {
+          "src": "assets/issue-09-p075.jpg",
+          "captionZh": "帕拉杰诺夫的狱中艺术",
+          "captionEn": "Parajanov’s prison art",
+          "width": 1041,
+          "height": 1461
+        },
+        {
+          "src": "assets/issue-09-p117.jpg",
+          "captionZh": "萨尔瓦多监狱摄影",
+          "captionEn": "Prison photography in El Salvador",
+          "width": 1041,
+          "height": 1461
+        }
+      ],
+      "pdf": {
+        "available": true,
+        "read": true,
+        "download": true,
+        "sizeTextZh": "中文原始电子版，31.5 MB。",
+        "sizeTextEn": "Original Chinese-language digital edition, 31.5 MB.",
+        "fileZh": "狱望Ⅸ.pdf",
+        "fileEn": "Prison Art IX.pdf"
+      },
+      "contentsPages": [
+        "assets/issue-09-p002.jpg",
+        "assets/issue-09-p003.jpg"
+      ],
+      "contentsTextZh": [],
+      "contentsTextEn": []
+    }
+  ],
+  "wip": [
+    {
+      "id": "prison-planet",
+      "titleZh": "玩转监狱",
+      "titleEn": "Prison Planet",
+      "descZh": "监狱遗址、博物馆与主题旅行。",
+      "descEn": "Former prisons, museums and themed journeys.",
+      "url": "https://map.prison-art.cn/"
+    },
+    {
+      "id": "dream-catching",
+      "titleZh": "捕梦要略",
+      "titleEn": null,
+      "descZh": null,
+      "descEn": null,
+      "url": null
+    },
+    {
+      "id": "nakamoto-temple",
+      "titleZh": "中本聪庙",
+      "titleEn": null,
+      "descZh": null,
+      "descEn": null,
+      "url": null
+    }
+  ],
+  "ui": {
+    "filmsTitle": [
+      "纪录片",
+      "Documentary films"
+    ],
+    "publicationsTitle": [
+      "出版",
+      "Publications"
+    ],
+    "wipTitle": [
+      "正在进行的创作",
+      "Work in Progress"
+    ],
+    "wipNote": [
+      "一些仍在展开中的创作与探索，保持开放，不预设完成的时间。",
+      "Ongoing creative work and explorations, left open without a fixed finish line."
+    ],
+    "detailsToFollow": [
+      "内容待补充",
+      "Details to follow"
+    ],
+    "allFilms": [
+      "全部纪录片",
+      "All films"
+    ],
+    "allIssues": [
+      "全部期刊",
+      "All issues"
+    ],
+    "backHome": [
+      "返回首页",
+      "Back to home"
+    ],
+    "backToFilms": [
+      "返回纪录片",
+      "Back to films"
+    ],
+    "backToPublications": [
+      "返回出版",
+      "Back to publications"
+    ],
+    "synopsis": [
+      "影片简介",
+      "Synopsis"
+    ],
+    "stills": [
+      "电影剧照",
+      "Stills"
+    ],
+    "notes": [
+      "创作手记",
+      "Filmmaker’s notes"
+    ],
+    "credits": [
+      "主创信息",
+      "Credits"
+    ],
+    "director": [
+      "导演",
+      "Director"
+    ],
+    "contents": [
+      "目录与精选内页",
+      "Contents & selected pages"
+    ],
+    "contentsHeading": [
+      "目录",
+      "Contents"
+    ],
+    "pagesHeading": [
+      "精选内页",
+      "Selected pages"
+    ],
+    "readPdf": [
+      "在线阅读完整 PDF",
+      "Read the full PDF"
+    ],
+    "downloadPdf": [
+      "免费下载 PDF",
+      "Download PDF (free)"
+    ],
+    "notPublic": [
+      "暂不公开",
+      "Not publicly available"
+    ],
+    "visitWebsite": [
+      "访问网站",
+      "Visit the website"
+    ],
+    "prevFilm": [
+      "上一部",
+      "Previous"
+    ],
+    "nextFilm": [
+      "下一部",
+      "Next"
+    ]
+  }
+}
