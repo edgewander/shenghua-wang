@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TPL = os.path.join(ROOT, "tools", "templates")
 DATA = json.load(open(os.path.join(ROOT, "data", "site.json"), encoding="utf-8"))
 DOMAIN = DATA["site"]["domain"]
-VERSION = "?v=20261227-bilingual-toc"
+VERSION = "?v=20261227-materials"
 UI = DATA["ui"]
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"]
 
@@ -397,7 +397,13 @@ def render_film_page(film, lang):
     notes_html = ""
     notes = film["notesZh"] if zh else film["notesEn"]
     if notes:
-        notes_html = f'<h2>{"创作手记" if zh else "Filmmaker’s notes"}</h2><div class="film-notes">' + "".join(notes) + "</div>"
+        inner = "".join(notes)
+        inner = re.sub(r'\b(src|href|data-image)="(?!https?://|\.\./|/|#|data:)([^"]+)"',
+                       lambda m: f'{m.group(1)}="{prefix}{m.group(2)}"', inner)
+        if not zh:
+            inner = ('<p class="notes-lang">Filmmaker’s notes in original Chinese; English translation to follow.</p>'
+                     '<div lang="zh-Hans">' + inner + '</div>')
+        notes_html = f'<h2>{"创作手记" if zh else "Filmmaker’s notes"}</h2><div class="film-notes">{inner}</div>'
 
     prev_film = DATA["films"][idx - 1] if idx > 0 else None
     next_film = DATA["films"][idx + 1] if idx < len(DATA["films"]) - 1 else None
@@ -475,21 +481,31 @@ def render_issue_page(issue, lang):
         )
     contents_html = ""
     if issue.get("contentsSections"):
-        note = ("按原刊目录整理；完整目录亦见上方目录页图片。"
-                if zh else
-                "Original Chinese article titles reproduced from the print edition; English section headings as printed. See the scanned contents pages above as well.")
+        secs = issue["contentsSections"]
+        all_bilingual = all(s.get("en") for s in secs)
+        has_scan = bool(issue.get("contentsPages"))
+        if zh:
+            note = "按原刊目录整理；完整目录亦见上方目录页图片。" if has_scan else "按原刊目录整理。"
+        elif all_bilingual:
+            note = ("Original Chinese article titles reproduced from the print edition; English section headings as printed."
+                    + (" See the scanned contents pages above as well." if has_scan else ""))
+        else:
+            note = ("Original Chinese table of contents reproduced from the print edition; English translation to follow."
+                    + (" See the scanned contents page above as well." if has_scan else ""))
         sections = []
-        for sec in issue["contentsSections"]:
-            heading = sec["zh"] if zh else sec["en"]
-            sub = sec["en"] if zh else sec["zh"]
+        for sec in secs:
+            if zh:
+                heading, sub = sec["zh"], sec.get("en", "")
+            elif sec.get("en"):
+                heading, sub = sec["en"], sec["zh"]
+            else:
+                heading, sub = sec["zh"], ""
             items = "".join(
                 f'<li><span>{e(it["title"])}</span><i>{e(it["page"])}</i></li>'
                 for it in sec["items"]
             )
-            sections.append(
-                f'<section class="issue-toc-section"><h3><span>{e(heading)}</span><small>{e(sub)}</small></h3>'
-                f'<ol>{items}</ol></section>'
-            )
+            head = f'<h3><span>{e(heading)}</span>' + (f'<small>{e(sub)}</small>' if sub else "") + '</h3>' if heading else ""
+            sections.append(f'<section class="issue-toc-section">{head}<ol>{items}</ol></section>')
         contents_html = (
             '<div class="issue-contents"><h2>' + ("目录" if zh else "Contents") + '</h2>'
             f'<p class="issue-contents-note">{e(note)}</p>'
@@ -668,32 +684,60 @@ def build_todo():
         "|---|---|---|",
     ]
     for f in DATA["films"]:
-        have = "海报、中英文片名、年份、片长、简介" if f["poster"] else "中英文片名、年份、片长、简介"
+        have = ["中英文片名、年份、片长、简介"]
+        if f["poster"]:
+            have.append("正式海报")
         if f["creditZh"]:
-            have += "、主创署名"
-        lines.append(f"| {f['titleZh']} / {f['titleEn']} | {have} | "
-                     + ("正式海报、" if not f["poster"] else "")
-                     + "电影剧照（含图注与尺寸）、创作手记（支持长文与图文混排）、完整主创名单 |")
+            have.append("主创署名")
+        if f["stills"]:
+            have.append(f"剧照 {len(f['stills'])} 张")
+        if f["notesZh"]:
+            have.append("创作手记原文")
+        pending = []
+        if not f["poster"]:
+            pending.append("正式海报")
+        if not f["stills"]:
+            pending.append("电影剧照（含图注与尺寸）")
+        if not f["notesZh"]:
+            pending.append("创作手记（支持长文与图文混排）")
+        pending.append("完整主创名单")
+        lines.append(f"| {f['titleZh']} / {f['titleEn']} | {'、'.join(have)} | {'、'.join(pending)} |")
     lines += [
         "",
         "说明：导演署名按本站个人作品档案统一为王胜华 / Wang Shenghua；其余主创仅展示现有真实署名。",
         "展映经历、获奖与收藏记录未提供，未在任何页面添加。",
+        "现有创作手记均按作者原始文稿逐字录入，英文页暂保留中文原文并附说明；如需英文全译可后续补入。",
         "",
         "## 二、《狱望》九期杂志",
         "",
         "第九期已具备封面、主题简介、按原刊整理的文字版目录（7 个栏目、20 篇）、目录页图片（p002 / p003）、精选内页 7 张及授权公开的完整 PDF 阅读与下载。",
-        "第一至第八期目前仅有原始封面与已确认的出版时间（第八期出版时间未确认），以下资料待补充：",
         "",
         "| 期号 | 已有 | 待补充 |",
         "|---|---|---|",
     ]
     for issue in DATA["issues"][:8]:
-        date = issue["date"] or "待确认"
-        lines.append(f"| {issue['labelZh']} / {issue['labelEn']} | 原始封面、出版时间：{date} | "
-                     "当期主题或内容简介、完整文章目录、精选内页图片；如获授权，可提供原始 PDF |")
+        have = [f"原始封面、出版时间：{issue['date'] or '待确认'}"]
+        pending = []
+        if issue.get("contentsSections"):
+            n_items = sum(len(s["items"]) for s in issue["contentsSections"])
+            have.append(f"文字版目录（{n_items} 篇）")
+        else:
+            pending.append("完整文章目录")
+        if issue.get("pages"):
+            have.append(f"目录或内页图片 {len(issue['pages'])} 张")
+        else:
+            pending.append("精选内页图片")
+        if issue.get("themeZh"):
+            have.append("主题简介")
+        else:
+            pending.append("当期主题或内容简介")
+        pending.append("如获授权，可提供原始 PDF")
+        lines.append(f"| {issue['labelZh']} / {issue['labelEn']} | {'、'.join(have)} | {'、'.join(pending)} |")
     lines += [
         "",
-        "第九期文章标题目前仅保留原刊中文，未提供正式英译；英文页以原刊中文标题配合英文栏目名呈现。",
+        "第一至第八期暂不开放完整 PDF 下载。",
+        "第九期与第 1–5、8 期文字目录按原刊中文呈现；第九期原刊目录页本身印有英文栏目名，其余各期如需英文译名或目录英译可后续补入。",
+        "第二期目录截图分辨率较低，个别译名（如「迦曼的艺术」「小圆千浦」「莉兹·萨丁」）建议对照原刊复核。",
         "",
         "## 三、正在进行的创作 / Work in Progress",
         "",
@@ -707,7 +751,7 @@ def build_todo():
         "",
         "- 纪录片与杂志独立社交分享封面（1200×630）：当前各详情页使用对应真实海报或杂志封面作为分享图。",
         "- 旅行随笔英文正文：现有英文模式保留中文原文并附说明，如需全文英译可后续补入。",
-        "- 第八期出版时间待确认后填入 `data/site.json`。",
+        "- 《寻找鲜娅》手记中两张网络资料照片如涉及版权顾虑，可随时移除。",
         "",
     ]
     write("CONTENT-TODO.md", "\n".join(lines))
