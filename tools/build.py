@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TPL = os.path.join(ROOT, "tools", "templates")
 DATA = json.load(open(os.path.join(ROOT, "data", "site.json"), encoding="utf-8"))
 DOMAIN = DATA["site"]["domain"]
-VERSION = "?v=20261227-bilingual"
+VERSION = "?v=20261227-bilingual-toc"
 UI = DATA["ui"]
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"]
 
@@ -474,7 +474,28 @@ def render_issue_page(issue, lang):
             f'<p class="fine">{e(issue["pdf"]["sizeTextZh"] if zh else issue["pdf"]["sizeTextEn"])}</p>'
         )
     contents_html = ""
-    if issue["contentsTextZh"] or issue["contentsTextEn"]:
+    if issue.get("contentsSections"):
+        note = ("按原刊目录整理；完整目录亦见上方目录页图片。"
+                if zh else
+                "Original Chinese article titles reproduced from the print edition; English section headings as printed. See the scanned contents pages above as well.")
+        sections = []
+        for sec in issue["contentsSections"]:
+            heading = sec["zh"] if zh else sec["en"]
+            sub = sec["en"] if zh else sec["zh"]
+            items = "".join(
+                f'<li><span>{e(it["title"])}</span><i>{e(it["page"])}</i></li>'
+                for it in sec["items"]
+            )
+            sections.append(
+                f'<section class="issue-toc-section"><h3><span>{e(heading)}</span><small>{e(sub)}</small></h3>'
+                f'<ol>{items}</ol></section>'
+            )
+        contents_html = (
+            '<div class="issue-contents"><h2>' + ("目录" if zh else "Contents") + '</h2>'
+            f'<p class="issue-contents-note">{e(note)}</p>'
+            '<div class="issue-toc">' + "".join(sections) + "</div></div>"
+        )
+    elif issue["contentsTextZh"] or issue["contentsTextEn"]:
         lines = issue["contentsTextZh"] if zh else issue["contentsTextEn"]
         contents_html = '<div class="issue-contents"><h2>' + ("目录" if zh else "Contents") + '</h2><ul>' + "".join(f"<li>{e(x)}</li>" for x in lines) + "</ul></div>"
     pages_html = ""
@@ -566,6 +587,7 @@ def build_existing_pages():
         tpl = open(os.path.join(src_dir, name), encoding="utf-8").read()
         for lang in ("zh", "en"):
             out_path = name if lang == "zh" else "en/" + name
+            prefix = "../" * (out_path.count("/"))
             zh_path = name
             en_path = "en/" + name
             text = tpl
@@ -595,11 +617,11 @@ def build_existing_pages():
                         h1 = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
                         en_h1 = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h1.group(1))).strip() if h1 else "Shenghua Wang"
                         text = text.replace(m.group(0), f"<title>{e(en_h1)} | Shenghua Wang</title>")
-                text = re.sub(r'<script src="site\.js\?v=[^"]*" defer></script>', f'<script src="site.js{VERSION}" defer></script>', text)
-                text = re.sub(r'<link rel="stylesheet" href="style\.css\?v=[^"]*">', f'<link rel="stylesheet" href="style.css{VERSION}">', text)
+                text = re.sub(r'<script src="(?:\.\./)*site\.js\?v=[^"]*" defer></script>', f'<script src="{prefix}site.js{VERSION}" defer></script>', text)
+                text = re.sub(r'<link rel="stylesheet" href="(?:\.\./)*style\.css\?v=[^"]*">', f'<link rel="stylesheet" href="{prefix}style.css{VERSION}">', text)
             else:
-                text = re.sub(r'<script src="site\.js\?v=[^"]*" defer></script>', f'<script src="site.js{VERSION}" defer></script>', text)
-                text = re.sub(r'<link rel="stylesheet" href="style\.css\?v=[^"]*">', f'<link rel="stylesheet" href="style.css{VERSION}">', text)
+                text = re.sub(r'<script src="(?:\.\./)*site\.js\?v=[^"]*" defer></script>', f'<script src="{prefix}site.js{VERSION}" defer></script>', text)
+                text = re.sub(r'<link rel="stylesheet" href="(?:\.\./)*style\.css\?v=[^"]*">', f'<link rel="stylesheet" href="{prefix}style.css{VERSION}">', text)
             write(out_path, text)
 
 
@@ -659,7 +681,7 @@ def build_todo():
         "",
         "## 二、《狱望》九期杂志",
         "",
-        "第九期已具备封面、主题简介、目录页图片（p002 / p003）、精选内页 7 张及授权公开的完整 PDF 阅读与下载。",
+        "第九期已具备封面、主题简介、按原刊整理的文字版目录（7 个栏目、20 篇）、目录页图片（p002 / p003）、精选内页 7 张及授权公开的完整 PDF 阅读与下载。",
         "第一至第八期目前仅有原始封面与已确认的出版时间（第八期出版时间未确认），以下资料待补充：",
         "",
         "| 期号 | 已有 | 待补充 |",
@@ -671,7 +693,7 @@ def build_todo():
                      "当期主题或内容简介、完整文章目录、精选内页图片；如获授权，可提供原始 PDF |")
     lines += [
         "",
-        "第九期可选补充：文字版目录（当前以真实目录页图片 p002 / p003 呈现）。",
+        "第九期文章标题目前仅保留原刊中文，未提供正式英译；英文页以原刊中文标题配合英文栏目名呈现。",
         "",
         "## 三、正在进行的创作 / Work in Progress",
         "",
