@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TPL = os.path.join(ROOT, "tools", "templates")
 DATA = json.load(open(os.path.join(ROOT, "data", "site.json"), encoding="utf-8"))
 DOMAIN = DATA["site"]["domain"]
-VERSION = "?v=20261227-crossroad"
+VERSION = "?v=20261227-issuepages"
 UI = DATA["ui"]
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"]
 
