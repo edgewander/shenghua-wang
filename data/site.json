@@ -297,7 +297,29 @@
       "synopsisEn": [
         "Shizidao is an abandoned village in the hills west of Beijing. The travel-loving poet A Jian and his longtime companion Sun Min have been there dozens of times. In April 2019, they took me and poet Zeng Dekuang hiking to Shizidao. On the hillside we piled up a small tower of stones for our late friend Xiao Zhao. On the way down the next day, Zeng Dekuang stubbornly displayed banners printed with his poetic ideas along remote roads, in abandoned villages and ravines, staging a series of very earnest “performances.”"
       ],
-      "stills": [],
+      "stills": [
+        {
+          "src": "assets/stills/cross-road-01.webp",
+          "captionZh": "《十字道》剧照 01",
+          "captionEn": "Cross Road, still 01",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "src": "assets/stills/cross-road-02.webp",
+          "captionZh": "《十字道》剧照 02",
+          "captionEn": "Cross Road, still 02",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "src": "assets/stills/cross-road-03.webp",
+          "captionZh": "《十字道》剧照 03",
+          "captionEn": "Cross Road, still 03",
+          "width": 1600,
+          "height": 900
+        }
+      ],
       "notesZh": [],
       "notesEn": []
     },
