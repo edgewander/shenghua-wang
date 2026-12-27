@@ -761,6 +761,27 @@
           "captionEn": "《扎哈尔·朵甘——从班克斯一件涂鸦说起》内页",
           "width": 593,
           "height": 842
+        },
+        {
+          "src": "assets/issues/issue-02-p069.webp",
+          "captionZh": "《监狱里的精神病患者》内页",
+          "captionEn": "《监狱里的精神病患者》内页",
+          "width": 1188,
+          "height": 830
+        },
+        {
+          "src": "assets/issues/issue-02-p093.webp",
+          "captionZh": "《上世纪充满艺术美感的罪犯肖像》内页",
+          "captionEn": "《上世纪充满艺术美感的罪犯肖像》内页",
+          "width": 1191,
+          "height": 842
+        },
+        {
+          "src": "assets/issues/issue-02-p098.webp",
+          "captionZh": "《监狱里的牛仔竞技》内页",
+          "captionEn": "《监狱里的牛仔竞技》内页",
+          "width": 590,
+          "height": 838
         }
       ],
       "pdf": null,
@@ -945,6 +966,41 @@
           "captionEn": "第三期目录",
           "width": 1300,
           "height": 1839
+        },
+        {
+          "src": "assets/issues/issue-03-p016.webp",
+          "captionZh": "《监狱游记｜喻井表面》内页",
+          "captionEn": "《监狱游记｜喻井表面》内页",
+          "width": 1154,
+          "height": 799
+        },
+        {
+          "src": "assets/issues/issue-03-p030.webp",
+          "captionZh": "《占领恶魔岛》内页",
+          "captionEn": "《占领恶魔岛》内页",
+          "width": 1145,
+          "height": 803
+        },
+        {
+          "src": "assets/issues/issue-03-p066.webp",
+          "captionZh": "《埃贡·席勒的画与日记》内页",
+          "captionEn": "《埃贡·席勒的画与日记》内页",
+          "width": 1173,
+          "height": 808
+        },
+        {
+          "src": "assets/issues/issue-03-p072.webp",
+          "captionZh": "《奈良原一高：监狱是一座流放的王国》内页",
+          "captionEn": "《奈良原一高：监狱是一座流放的王国》内页",
+          "width": 1186,
+          "height": 827
+        },
+        {
+          "src": "assets/issues/issue-03-p080.webp",
+          "captionZh": "《非洲诺奖得主渥雷·索因卡狱中诗抄》内页",
+          "captionEn": "《非洲诺奖得主渥雷·索因卡狱中诗抄》内页",
+          "width": 1190,
+          "height": 833
         }
       ],
       "pdf": null,
@@ -1149,6 +1205,27 @@
           "captionEn": "第四期目录",
           "width": 629,
           "height": 868
+        },
+        {
+          "src": "assets/issues/issue-04-p036.webp",
+          "captionZh": "《莱昂纳多·佩尔蒂埃》内页",
+          "captionEn": "《莱昂纳多·佩尔蒂埃》内页",
+          "width": 1261,
+          "height": 872
+        },
+        {
+          "src": "assets/issues/issue-04-p042.webp",
+          "captionZh": "《狱望》第四期内页（第 42–43 页）",
+          "captionEn": "《狱望》第四期内页（第 42–43 页）",
+          "width": 1262,
+          "height": 869
+        },
+        {
+          "src": "assets/issues/issue-04-p066.webp",
+          "captionZh": "《1947 年的圣昆廷监狱》内页",
+          "captionEn": "《1947 年的圣昆廷监狱》内页",
+          "width": 1257,
+          "height": 856
         }
       ],
       "pdf": null,
@@ -1311,6 +1388,41 @@
           "captionEn": "第五期目录",
           "width": 630,
           "height": 870
+        },
+        {
+          "src": "assets/issues/issue-05-p057.webp",
+          "captionZh": "《坐 46 年冤狱的理查德·菲利普斯与他的绘画》内页",
+          "captionEn": "《坐 46 年冤狱的理查德·菲利普斯与他的绘画》内页",
+          "width": 1101,
+          "height": 776
+        },
+        {
+          "src": "assets/issues/issue-05-p075.webp",
+          "captionZh": "《马格南摄影师保罗·佩勒格林作品选》内页",
+          "captionEn": "《马格南摄影师保罗·佩勒格林作品选》内页",
+          "width": 1109,
+          "height": 778
+        },
+        {
+          "src": "assets/issues/issue-05-p084.webp",
+          "captionZh": "《伏尔加河畔的女监》内页",
+          "captionEn": "《伏尔加河畔的女监》内页",
+          "width": 1108,
+          "height": 785
+        },
+        {
+          "src": "assets/issues/issue-05-p091.webp",
+          "captionZh": "《无尽之日》——委内瑞拉摄影师阿雷瓦罗·戈麦（一）",
+          "captionEn": "《无尽之日》——委内瑞拉摄影师阿雷瓦罗·戈麦（一）",
+          "width": 1112,
+          "height": 782
+        },
+        {
+          "src": "assets/issues/issue-05-p093.webp",
+          "captionZh": "《无尽之日》——委内瑞拉摄影师阿雷瓦罗·戈麦（二）",
+          "captionEn": "《无尽之日》——委内瑞拉摄影师阿雷瓦罗·戈麦（二）",
+          "width": 1187,
+          "height": 823
         }
       ],
       "pdf": null,
