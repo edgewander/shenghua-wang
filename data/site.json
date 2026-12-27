@@ -54,11 +54,11 @@
       "creditZh": null,
       "creditEn": null,
       "publiclyAvailable": true,
-      "poster": null,
-      "posterAltZh": null,
-      "posterAltEn": "",
-      "posterWidth": null,
-      "posterHeight": null,
+      "poster": "assets/sick-dust.webp",
+      "posterAltZh": "《迷尘》海报",
+      "posterAltEn": "Sick Dust poster",
+      "posterWidth": 1600,
+      "posterHeight": 900,
       "synopsisZh": [
         "我的家乡在北方一个落后农村，那里没什么资源，大家为了生计艰难的挣扎着，过的很粗糙。",
         "贾华平是我的发小，小名老贲，初中毕业没有继续读书，18岁那年和其他两个发小因抢劫坐牢，服刑四年多。我们在不同的地方上了四年学。",
@@ -71,7 +71,29 @@
         "After his release, Jia Huaping moved in street circles, ran a small coal mine, lent money at high interest, raised livestock, married and had children, and became deputy head of the village. He has now returned to his former trade, making a living lending money at high interest while maintaining an on-and-off relationship with people in the so-called underworld.",
         "Jia Huaping is talkative, worldly and adept at dealing with people. In addition to tending his business, he often mediates disputes of all kinds. I followed him to observe the different ways people in the village live."
       ],
-      "stills": [],
+      "stills": [
+        {
+          "src": "assets/stills/sick-dust-01.webp",
+          "captionZh": "《迷尘》剧照 01",
+          "captionEn": "Sick Dust, still 01",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "src": "assets/stills/sick-dust-02.webp",
+          "captionZh": "《迷尘》剧照 02",
+          "captionEn": "Sick Dust, still 02",
+          "width": 1600,
+          "height": 1060
+        },
+        {
+          "src": "assets/stills/sick-dust-03.webp",
+          "captionZh": "《迷尘》剧照 03",
+          "captionEn": "Sick Dust, still 03",
+          "width": 1600,
+          "height": 1060
+        }
+      ],
       "notesZh": [],
       "notesEn": []
     },
@@ -341,7 +363,43 @@
         "When I thought of Xian Ya in 2020, I found that although she had once been active online, very few searchable traces remained.",
         "The film documents three journeys to Sichuan between 2021 and 2023, when I went with seven or eight friends in search of Xian Ya."
       ],
-      "stills": [],
+      "stills": [
+        {
+          "src": "assets/stills/xianya-01.webp",
+          "captionZh": "《寻找鲜娅》剧照 01",
+          "captionEn": "Ashes of Time, still 01",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "src": "assets/stills/xianya-02.webp",
+          "captionZh": "《寻找鲜娅》剧照 02",
+          "captionEn": "Ashes of Time, still 02",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "src": "assets/stills/xianya-03.webp",
+          "captionZh": "《寻找鲜娅》剧照 03",
+          "captionEn": "Ashes of Time, still 03",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "src": "assets/stills/xianya-04.webp",
+          "captionZh": "《寻找鲜娅》剧照 04",
+          "captionEn": "Ashes of Time, still 04",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "src": "assets/stills/xianya-05.webp",
+          "captionZh": "《寻找鲜娅》剧照 05",
+          "captionEn": "Ashes of Time, still 05",
+          "width": 1600,
+          "height": 1200
+        }
+      ],
       "notesZh": [
         "<p class=\"notes-epigraph\">\nWhere Have All the Flowers Gone? Pete Seeger - Pete Seeger's Greatest Hits</p>",
         "<h3>谁是鲜娅？</h3>",
@@ -377,10 +435,7 @@
         "<blockquote>这里埋着一朵/举世无双玫瑰/北师大有他的还魂草/大雁塔有他的转经轮/也曾在酒杯里迷惘/诗歌里释放天真/灰烬里寻找解脱/如今他给自己放了长假/去天堂唱诗班/用吉他诉说红尘烦恼和华用大雪为他受洗/圣母玛利亚将他化身为亚当/新的福音书诞生之日/苹果树下，他为自己预约了转世规则。</blockquote>",
         "<h3>写 给 小 招</h3>",
         "<blockquote>孩子<br>瞧你笑得一脸灿烂<br>仿佛尘世的千般苦从未在你身上打上烙印<br>夜是这般酸楚<br>泪珠儿掉地上都能听到脚印<br>阳光却因你的飞升变得温馨<br>撩开寒窗看到的那盏龙卷云是你麽？<br>亦或你更像云雀<br>不再开启歌喉<br>只把岸的福音露出端倪<br>让人类去怀想你的好你的坏<br>你彻夜不眠绷紧的那根弦端出的一缸过滤嘴<br>饕餮的人<br>想起你为我们做的最后一顿晚餐<br>争渡<br>争渡<br>争渡<br>那间蒲松龄笔下的鬼屋因你不辞而别水缸结了冰<br>你这调皮的孩子苦命的孩子善良的孩子叛逆的孩子<br>人间尤物啊<br>跪向北大一瞬<br>爱情附了体<br>把大雁塔作为磕长头递交遗嘱</blockquote>",
-        "<p class=\"notes-date\">2011/3/1日书</p>",
-        "<p class=\"notes-byline\">两张网上找来的鲜娅的照片</p>",
-        "<figure><img src=\"assets/notes/xianya-01.webp\" alt=\"鲜娅（网络资料照片）\" width=\"690\" height=\"517\" loading=\"lazy\" decoding=\"async\"><figcaption>鲜娅（网络资料照片）</figcaption></figure>",
-        "<figure><img src=\"assets/notes/xianya-02.webp\" alt=\"鲜娅（网络资料照片）\" width=\"490\" height=\"367\" loading=\"lazy\" decoding=\"async\"><figcaption>鲜娅（网络资料照片）</figcaption></figure>"
+        "<p class=\"notes-date\">2011/3/1日书</p>"
       ],
       "notesEn": [
         "<p class=\"notes-epigraph\">\nWhere Have All the Flowers Gone? Pete Seeger - Pete Seeger's Greatest Hits</p>",
@@ -417,11 +472,22 @@
         "<blockquote>这里埋着一朵/举世无双玫瑰/北师大有他的还魂草/大雁塔有他的转经轮/也曾在酒杯里迷惘/诗歌里释放天真/灰烬里寻找解脱/如今他给自己放了长假/去天堂唱诗班/用吉他诉说红尘烦恼和华用大雪为他受洗/圣母玛利亚将他化身为亚当/新的福音书诞生之日/苹果树下，他为自己预约了转世规则。</blockquote>",
         "<h3>写 给 小 招</h3>",
         "<blockquote>孩子<br>瞧你笑得一脸灿烂<br>仿佛尘世的千般苦从未在你身上打上烙印<br>夜是这般酸楚<br>泪珠儿掉地上都能听到脚印<br>阳光却因你的飞升变得温馨<br>撩开寒窗看到的那盏龙卷云是你麽？<br>亦或你更像云雀<br>不再开启歌喉<br>只把岸的福音露出端倪<br>让人类去怀想你的好你的坏<br>你彻夜不眠绷紧的那根弦端出的一缸过滤嘴<br>饕餮的人<br>想起你为我们做的最后一顿晚餐<br>争渡<br>争渡<br>争渡<br>那间蒲松龄笔下的鬼屋因你不辞而别水缸结了冰<br>你这调皮的孩子苦命的孩子善良的孩子叛逆的孩子<br>人间尤物啊<br>跪向北大一瞬<br>爱情附了体<br>把大雁塔作为磕长头递交遗嘱</blockquote>",
-        "<p class=\"notes-date\">2011/3/1日书</p>",
-        "<p class=\"notes-byline\">两张网上找来的鲜娅的照片</p>",
-        "<figure><img src=\"assets/notes/xianya-01.webp\" alt=\"鲜娅（网络资料照片）\" width=\"690\" height=\"517\" loading=\"lazy\" decoding=\"async\"><figcaption>鲜娅（网络资料照片）</figcaption></figure>",
-        "<figure><img src=\"assets/notes/xianya-02.webp\" alt=\"鲜娅（网络资料照片）\" width=\"490\" height=\"367\" loading=\"lazy\" decoding=\"async\"><figcaption>鲜娅（网络资料照片）</figcaption></figure>"
-      ]
+        "<p class=\"notes-date\">2011/3/1日书</p>"
+      ],
+      "reviewsZh": [
+        {
+          "author": "何挽意",
+          "paragraphs": [
+            "我第一次看到王胜华导演的《寻找鲜娅》海报时就对这个片名感到很好奇。鲜娅是谁？为什么要寻找她？最后他们有没有找到她？",
+            "鲜娅是一个诗人，待过成都，也曾北漂，他们要找她，却还是去了她最初工作的绵阳。她的诗歌年代始于20年前，她的热情滋润许多的诗人画家，而10年前，她自己却消失了。",
+            "寻找鲜娅，也寻找绵阳城里的三线工厂。三线建设业已成为过去，2020代的现在，为什么还要寻找三线遗迹里的鲜娅呢？鲜娅从工厂里出来，写风格奇特的诗；鲜娅去北京，在香山卖红叶，谋生也谋自由。然后鲜娅被关进精神病院，成为一些人口中的失常者。然后失踪。",
+            "毫无疑问鲜娅失踪了，不仅仅是我们不再看到她的踪迹，还因为她从正常人的范畴中被排除开来了。然而到底什么才是正常，到底什么才是真正属于人的热情、欲望、自由？",
+            "寻找鲜娅，也是寻找她被误判的生活，寻找不能由她自己界定的正常的标准，以及一个不得不发出的问题的答案。这个问题是：在我们所处的当下，我们到底能不能拥有正常的生活，我们是不是时不时地在剥夺别人的正常，也被人剥夺？",
+            "寻找鲜娅，最终也寻找我们自己的生活。"
+          ]
+        }
+      ],
+      "reviewsEn": []
     }
   ],
   "issues": [
@@ -1378,15 +1444,159 @@
       "cover": "assets/prison-art-06.webp",
       "coverWidth": 1448,
       "coverHeight": 2048,
-      "themeZh": null,
-      "themeEn": null,
+      "themeZh": "监狱杂谈、监狱文学、监狱绘画与摄影；本期封面、封底均取自美国摄影师 Richard Ross 的摄影作品。",
+      "themeEn": "Essays, prison literature, prison painting and photography. Cover and back cover: photographs by Richard Ross.",
       "contentsZh": [],
       "contentsEn": [],
-      "pages": [],
+      "pages": [
+        {
+          "src": "assets/issues/issue-06-toc.webp",
+          "captionZh": "第六期目录",
+          "captionEn": "第六期目录",
+          "width": 1400,
+          "height": 1980
+        },
+        {
+          "src": "assets/issues/issue-06-p010.webp",
+          "captionZh": "《21 世纪仍然在役的古拉格监狱》内页（第 14–15 页）",
+          "captionEn": "Selected pages 14–15",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "assets/issues/issue-06-p019.webp",
+          "captionZh": "《安哥拉监狱的临终恩典》内页（第 32–33 页）",
+          "captionEn": "Selected pages 32–33",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "assets/issues/issue-06-p020.webp",
+          "captionZh": "《西蒙与佩罗》内页（第 34–35 页）",
+          "captionEn": "Selected pages 34–35",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "assets/issues/issue-06-p042.webp",
+          "captionZh": "美国监狱死刑刑室一览（第 78–79 页）",
+          "captionEn": "Selected pages 78–79",
+          "width": 1400,
+          "height": 990
+        }
+      ],
       "pdf": null,
-      "contentsPages": [],
+      "contentsPages": [
+        "assets/issues/issue-06-toc.webp"
+      ],
       "contentsTextZh": [],
-      "contentsTextEn": []
+      "contentsTextEn": [],
+      "contentsSections": [
+        {
+          "zh": "监狱杂谈",
+          "en": "",
+          "items": [
+            {
+              "title": "监狱建筑改造大挑战",
+              "page": "01"
+            },
+            {
+              "title": "百年变迁饮马塘",
+              "page": "10"
+            },
+            {
+              "title": "21 世纪仍然在役的古拉格监狱",
+              "page": "14"
+            }
+          ]
+        },
+        {
+          "zh": "监狱文学",
+          "en": "",
+          "items": [
+            {
+              "title": "瑶溪诗选",
+              "page": "19"
+            },
+            {
+              "title": "流放大西北",
+              "page": "22"
+            },
+            {
+              "title": "安哥拉监狱的临终恩典",
+              "page": "30"
+            }
+          ]
+        },
+        {
+          "zh": "监狱绘画",
+          "en": "",
+          "items": [
+            {
+              "title": "《西蒙与佩罗》",
+              "page": "34"
+            },
+            {
+              "title": "原生艺术家克里斯·威尔逊",
+              "page": "41"
+            },
+            {
+              "title": "缅甸艺术家登林",
+              "page": "45"
+            },
+            {
+              "title": "罗尼·古德曼",
+              "page": "49"
+            },
+            {
+              "title": "新几何观念主义画家彼得·哈雷",
+              "page": "54"
+            },
+            {
+              "title": "南非画家恩戈贝尼",
+              "page": "58"
+            }
+          ]
+        },
+        {
+          "zh": "监狱摄影",
+          "en": "",
+          "items": [
+            {
+              "title": "法国摄影师格利高里·科尔加诺作品",
+              "page": "63"
+            },
+            {
+              "title": "罗马尼亚摄影师科斯明·布姆布特作品",
+              "page": "68"
+            },
+            {
+              "title": "劳埃德·德格恩作品",
+              "page": "72"
+            },
+            {
+              "title": "美国监狱死刑刑室一览",
+              "page": "77"
+            },
+            {
+              "title": "高安渡埠农场",
+              "page": "84"
+            },
+            {
+              "title": "80 年代美国铁窗背后的生活照",
+              "page": "89"
+            },
+            {
+              "title": "等待审判的西非少年们",
+              "page": "93"
+            },
+            {
+              "title": "Habibi 我的爱",
+              "page": "100"
+            }
+          ]
+        }
+      ]
     },
     {
       "number": 7,
@@ -1396,15 +1606,178 @@
       "cover": "assets/prison-art-07.webp",
       "coverWidth": 1447,
       "coverHeight": 2048,
-      "themeZh": null,
-      "themeEn": null,
+      "themeZh": "卷首《“我喜欢没有自由的感觉”——一则未完成的访谈》，另有监狱文学、音乐、绘画、摄影与监狱旅游。",
+      "themeEn": "An unfinished interview, plus prison literature, music, painting, photography and prison tourism.",
       "contentsZh": [],
       "contentsEn": [],
-      "pages": [],
+      "pages": [
+        {
+          "src": "assets/issues/issue-07-toc.webp",
+          "captionZh": "第七期目录",
+          "captionEn": "第七期目录",
+          "width": 1179,
+          "height": 794
+        },
+        {
+          "src": "assets/issues/issue-07-p001.webp",
+          "captionZh": "第七期精选内页（第 26–27 页）",
+          "captionEn": "Selected pages 26–27",
+          "width": 1185,
+          "height": 834
+        }
+      ],
       "pdf": null,
-      "contentsPages": [],
+      "contentsPages": [
+        "assets/issues/issue-07-toc.webp"
+      ],
       "contentsTextZh": [],
-      "contentsTextEn": []
+      "contentsTextEn": [],
+      "contentsSections": [
+        {
+          "zh": "卷首",
+          "en": "",
+          "items": [
+            {
+              "title": "“我喜欢没有自由的感觉” ——一则未完成的访谈",
+              "page": "01"
+            }
+          ]
+        },
+        {
+          "zh": "监狱文学",
+          "en": "",
+          "items": [
+            {
+              "title": "邓胡子诗作",
+              "page": "03"
+            },
+            {
+              "title": "周伦佑诗选",
+              "page": "06"
+            },
+            {
+              "title": "马后代诗作",
+              "page": "09"
+            },
+            {
+              "title": "裴纳穹的诗",
+              "page": "14"
+            },
+            {
+              "title": "胡风的诗",
+              "page": "15"
+            }
+          ]
+        },
+        {
+          "zh": "监狱音乐",
+          "en": "",
+          "items": [
+            {
+              "title": "俄罗斯监狱说唱歌手 Gio Pika 的古拉格囚徒之歌",
+              "page": "20"
+            },
+            {
+              "title": "Jail Time Records",
+              "page": "24"
+            },
+            {
+              "title": "优人神鼓 & [ 影监鼓艺计划 ]",
+              "page": "26"
+            },
+            {
+              "title": "监狱主办的达罗卡电影节",
+              "page": "28"
+            }
+          ]
+        },
+        {
+          "zh": "监狱绘画",
+          "en": "",
+          "items": [
+            {
+              "title": "苏丹画家萨拉·埃尔默画作",
+              "page": "30"
+            },
+            {
+              "title": "约翰·雷斯科",
+              "page": "33"
+            },
+            {
+              "title": "最后的晚餐",
+              "page": "36"
+            },
+            {
+              "title": "重生第一顿饭",
+              "page": "41"
+            },
+            {
+              "title": "舌尖上的监狱之伦敦篇",
+              "page": "45"
+            }
+          ]
+        },
+        {
+          "zh": "监狱摄影",
+          "en": "",
+          "items": [
+            {
+              "title": "不羁的蝴蝶 -- 匈牙利监狱常客费伦茨·迪克",
+              "page": "49"
+            },
+            {
+              "title": "米哈尔·切尔宾镜头下的乌克兰监狱",
+              "page": "54"
+            },
+            {
+              "title": "美国少管所里的年轻人",
+              "page": "60"
+            },
+            {
+              "title": "着便服的女犯们",
+              "page": "66"
+            },
+            {
+              "title": "山崎太郎普利策获奖作品",
+              "page": "70"
+            },
+            {
+              "title": "摄影师镜头下的黎巴嫩监狱",
+              "page": "77"
+            },
+            {
+              "title": "比斯普里镜头下的意大利监狱",
+              "page": "81"
+            },
+            {
+              "title": "亚历山大·格里亚季洛夫",
+              "page": "83"
+            }
+          ]
+        },
+        {
+          "zh": "监狱旅游",
+          "en": "",
+          "items": [
+            {
+              "title": "青海监狱旅游指南",
+              "page": "86"
+            },
+            {
+              "title": "雷马屏及大堡走访简报",
+              "page": "95"
+            },
+            {
+              "title": "安徽监狱旅游线路提要",
+              "page": "102"
+            },
+            {
+              "title": "智利的记忆与人权博物馆",
+              "page": "106"
+            }
+          ]
+        }
+      ]
     },
     {
       "number": 8,

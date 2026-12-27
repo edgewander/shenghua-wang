@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TPL = os.path.join(ROOT, "tools", "templates")
 DATA = json.load(open(os.path.join(ROOT, "data", "site.json"), encoding="utf-8"))
 DOMAIN = DATA["site"]["domain"]
-VERSION = "?v=20261227-materials"
+VERSION = "?v=20261227-materials2"
 UI = DATA["ui"]
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"]
 
@@ -405,6 +405,21 @@ def render_film_page(film, lang):
                      '<div lang="zh-Hans">' + inner + '</div>')
         notes_html = f'<h2>{"创作手记" if zh else "Filmmaker’s notes"}</h2><div class="film-notes">{inner}</div>'
 
+    reviews_html = ""
+    reviews = film.get("reviewsZh" if zh else "reviewsEn") or []
+    if reviews:
+        articles = "".join(
+            '<article>'
+            + (f'<p class="notes-byline">{e(r["author"])}</p>' if r.get("author") else "")
+            + "".join(f'<p>{e(p)}</p>' for p in r["paragraphs"])
+            + '</article>'
+            for r in reviews
+        )
+        if not zh:
+            articles = ('<p class="notes-lang">Chinese review; English translation to follow.</p>'
+                        '<div lang="zh-Hans">' + articles + '</div>')
+        reviews_html = f'<h2>{"影评" if zh else "Reviews"}</h2><div class="film-reviews">{articles}</div>'
+
     prev_film = DATA["films"][idx - 1] if idx > 0 else None
     next_film = DATA["films"][idx + 1] if idx < len(DATA["films"]) - 1 else None
     nav_prev = f'<a href="{e(prev_film["slug"] + ".html")}">← {e(prev_film["titleZh"] if zh else prev_film["titleEn"])}</a>' if prev_film else "<span></span>"
@@ -430,7 +445,7 @@ def render_film_page(film, lang):
         f'<span><b>{"片长：" if zh else "Runtime: "}</b>{e(film["durationZh"] if zh else film["durationEn"])}</span></div>'
         f'<div class="film-credits">{"".join(credits)}</div></div></div>'
         f'<div class="film-body"><h2>{"影片简介" if zh else "Synopsis"}</h2>{synopsis}</div>'
-        f'{stills_html}{notes_html}'
+        f'{stills_html}{notes_html}{reviews_html}'
         f'<div class="film-nav">{nav_prev}{nav_next}</div>'
         f'</main>\n{footer(out_path, lang)}\n{lightbox()}\n</body>\n</html>\n'
     )
@@ -693,6 +708,8 @@ def build_todo():
             have.append(f"剧照 {len(f['stills'])} 张")
         if f["notesZh"]:
             have.append("创作手记原文")
+        if f.get("reviewsZh"):
+            have.append(f"影评 {len(f['reviewsZh'])} 篇")
         pending = []
         if not f["poster"]:
             pending.append("正式海报")
@@ -736,7 +753,7 @@ def build_todo():
     lines += [
         "",
         "第一至第八期暂不开放完整 PDF 下载。",
-        "第九期与第 1–5、8 期文字目录按原刊中文呈现；第九期原刊目录页本身印有英文栏目名，其余各期如需英文译名或目录英译可后续补入。",
+        "第九期与第 1–8 期文字目录按原刊中文呈现；第九期原刊目录页本身印有英文栏目名，其余各期如需英文译名或目录英译可后续补入。",
         "第二期目录截图分辨率较低，个别译名（如「迦曼的艺术」「小圆千浦」「莉兹·萨丁」）建议对照原刊复核。",
         "",
         "## 三、正在进行的创作 / Work in Progress",
@@ -751,7 +768,7 @@ def build_todo():
         "",
         "- 纪录片与杂志独立社交分享封面（1200×630）：当前各详情页使用对应真实海报或杂志封面作为分享图。",
         "- 旅行随笔英文正文：现有英文模式保留中文原文并附说明，如需全文英译可后续补入。",
-        "- 《寻找鲜娅》手记中两张网络资料照片如涉及版权顾虑，可随时移除。",
+        "- 影评、创作手记与目录的英文全译：当前英文页保留中文原文并附说明，未做机器翻译。",
         "",
     ]
     write("CONTENT-TODO.md", "\n".join(lines))

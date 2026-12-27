@@ -430,9 +430,11 @@ html[lang=en] [data-en] > span[lang=en] {display:none!important}
 .film-meta-list b { font-weight:600;color:var(--ink) }
 .film-credits { border-top:1px solid var(--line);padding-top:14px;margin-top:14px;font-size:.92rem;color:var(--muted) }
 .film-credits p+p { margin-top:6px }
-.film-body, .film-notes, .issue-contents { max-width:72ch }
-.film-body h2, .film-notes h2, .issue-contents h2 { font-size:clamp(1.4rem,2.8vw,2.2rem);margin:40px 0 18px;padding-top:26px;border-top:1px solid var(--line) }
-.film-body p, .film-notes p { font-size:1.05rem;line-height:1.9;margin:0 0 1em }
+.film-body, .film-notes, .film-reviews, .issue-contents { max-width:72ch }
+.film-body h2, .film-notes h2, .film-reviews h2, .issue-contents h2 { font-size:clamp(1.4rem,2.8vw,2.2rem);margin:40px 0 18px;padding-top:26px;border-top:1px solid var(--line) }
+.film-body p, .film-notes p, .film-reviews p { font-size:1.05rem;line-height:1.9;margin:0 0 1em }
+.film-reviews article { border-left:2px solid var(--line);padding-left:22px }
+.film-reviews .notes-byline { font-weight:600;color:var(--green) }
 .film-stills { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px }
 .film-notes figure { margin:22px 0 }
 .film-notes figcaption { font-size:.85rem }
