@@ -1,0 +1,22 @@
+name: Homepage preview
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow beautifulsoup4 playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python tools/home_preview.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: homepage-preview
+          path: preview-output/
