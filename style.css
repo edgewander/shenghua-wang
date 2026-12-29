@@ -483,3 +483,20 @@ html[lang=en] [data-en] > span[lang=en] {display:none!important}
 .film-notes figure img { display:block;max-width:100%;height:auto }
 .film-notes figcaption { font-size:.85rem;color:var(--muted);margin-top:6px }
 .film-notes .notes-lang { font-size:.85rem;color:var(--muted);font-style:italic;margin:0 0 20px }
+
+/* Homepage refinement: keep original artwork proportions and accessible controls. */
+.home-page #top h1 {font-size:clamp(2.35rem,4.5vw,3.75rem)}
+.home-page #journeys.journey-feature {width:min(900px,calc(100% - 64px))}
+.home-page .journey-pause {width:44px;height:44px}
+.home-page .film-poster-wrap {background:#303a33}
+.home-page .merch-gallery {grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:620px){
+ .home-page #top.hero {grid-template-columns:minmax(0,1fr) minmax(84px,106px)}
+ .home-page #top h1 {font-size:clamp(2rem,8vw,2.25rem)}
+ .home-page .masthead nav a {min-height:44px;display:flex;align-items:center}
+ .home-page .language a {min-height:44px;display:flex;align-items:center}
+ .home-page #journeys.journey-feature {width:calc(100% - 36px)}
+ .home-page .journey-feature-copy {padding-right:65px!important}
+ .home-page .merch-gallery {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:reduce){.journey-slides img {transition:none}}
