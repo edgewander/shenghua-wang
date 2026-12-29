@@ -34,9 +34,11 @@
 
   // Fetch the two original PDF parts on demand and show size / progress feedback.
   const pdfButtons=[...document.querySelectorAll('[data-pdf]')];
+  // Resolve PDF parts relative to site.js so both Chinese and English pages hit /assets/.
+  const pdfBase=new URL('.',[...document.scripts].map(s=>s.src).find(src=>/site\.js/.test(src))||location.href).href;
   let pdfPromise, controller;
   async function fetchPart(n, signal, report) {
-    const response=await fetch('assets/prison-art-09-part'+n+'.bin',{signal});
+    const response=await fetch(pdfBase+'assets/prison-art-09-part'+n+'.bin',{signal});
     if(!response.ok) throw Error('PDF fetch failed');
     const declared=Number(response.headers.get('content-length'))||0;
     report(0,declared);
@@ -113,6 +115,34 @@
       status.textContent=en()?'Unable to load PDF. Please try again.':'PDF 加载失败，请重试。';
     }finally{pdfButtons.forEach(b=>b.disabled=false)}
   }));
+  // Run the travel slideshow only while visible, respecting reduced motion and pause.
+  const journey=document.querySelector('#journeys.journey-feature');
+  if(journey){
+    const slides=[...journey.querySelectorAll('.journey-slides img')];
+    const pause=journey.querySelector('.journey-pause');
+    const motion=matchMedia('(prefers-reduced-motion: reduce)');
+    let index=0, paused=motion.matches, visible=false, timer=null, generation=0;
+    const en=document.documentElement.lang==='en';
+    function sync(){
+      clearTimeout(timer);generation++;
+      if(pause){pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-pressed',String(paused));pause.setAttribute('aria-label',paused?(en?'Resume':'继续播放'):(en?'Pause':'暂停'));}
+      if(!paused&&visible&&!document.hidden&&slides.length>1)timer=setTimeout(advance,5000);
+    }
+    async function advance(){
+      const token=generation;
+      const next=(index+1)%slides.length, img=slides[next];
+      if(!img.hasAttribute('src'))img.src=img.dataset.src;
+      try{await img.decode();}catch(_){if(token===generation)sync();return;}
+      if(token!==generation)return;
+      slides[index].classList.remove('active');img.classList.add('active');index=next;sync();
+    }
+    pause?.addEventListener('click',()=>{paused=!paused;sync();});
+    if('IntersectionObserver' in window)new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();},{threshold:0.1}).observe(journey);
+    else visible=true;
+    document.addEventListener('visibilitychange',sync);
+    motion.addEventListener?.('change',()=>{paused=motion.matches;sync();});
+    sync();
+  }
   const box=document.querySelector('#lightbox');
   if (!box) return;
   const boxImage=box.querySelector('img');

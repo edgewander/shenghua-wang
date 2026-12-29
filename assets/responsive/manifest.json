@@ -1,0 +1,1320 @@
+{
+ "version": 1,
+ "quality": 80,
+ "items": {
+  "/assets/ashes-of-time.webp": {
+   "w": 590,
+   "h": 880,
+   "variants": [
+    {
+     "w": 160,
+     "h": 239,
+     "file": "h-d33c25fdd9b5-160w.webp",
+     "bytes": 2818
+    },
+    {
+     "w": 240,
+     "h": 358,
+     "file": "h-d33c25fdd9b5-240w.webp",
+     "bytes": 5282
+    },
+    {
+     "w": 320,
+     "h": 477,
+     "file": "h-d33c25fdd9b5-320w.webp",
+     "bytes": 8144
+    },
+    {
+     "w": 480,
+     "h": 716,
+     "file": "h-d33c25fdd9b5-480w.webp",
+     "bytes": 14946
+    }
+   ]
+  },
+  "/assets/book-healing-travel.webp": {
+   "w": 1335,
+   "h": 2048,
+   "variants": [
+    {
+     "w": 240,
+     "h": 368,
+     "file": "h-348244c927d6-240w.webp",
+     "bytes": 29320
+    },
+    {
+     "w": 320,
+     "h": 491,
+     "file": "h-348244c927d6-320w.webp",
+     "bytes": 45362
+    },
+    {
+     "w": 480,
+     "h": 736,
+     "file": "h-348244c927d6-480w.webp",
+     "bytes": 81436
+    },
+    {
+     "w": 640,
+     "h": 982,
+     "file": "h-348244c927d6-640w.webp",
+     "bytes": 122160
+    }
+   ]
+  },
+  "/assets/book-qinghuahua.webp": {
+   "w": 488,
+   "h": 792,
+   "variants": [
+    {
+     "w": 240,
+     "h": 390,
+     "file": "h-2e0d91be470c-240w.webp",
+     "bytes": 5552
+    },
+    {
+     "w": 320,
+     "h": 519,
+     "file": "h-2e0d91be470c-320w.webp",
+     "bytes": 8460
+    },
+    {
+     "w": 480,
+     "h": 779,
+     "file": "h-2e0d91be470c-480w.webp",
+     "bytes": 14546
+    }
+   ]
+  },
+  "/assets/book-xiaozhao.webp": {
+   "w": 563,
+   "h": 823,
+   "variants": [
+    {
+     "w": 240,
+     "h": 351,
+     "file": "h-320e8bf8c149-240w.webp",
+     "bytes": 5670
+    },
+    {
+     "w": 320,
+     "h": 468,
+     "file": "h-320e8bf8c149-320w.webp",
+     "bytes": 9544
+    },
+    {
+     "w": 480,
+     "h": 702,
+     "file": "h-320e8bf8c149-480w.webp",
+     "bytes": 16698
+    }
+   ]
+  },
+  "/assets/book-zhaoji.webp": {
+   "w": 937,
+   "h": 1249,
+   "variants": [
+    {
+     "w": 240,
+     "h": 320,
+     "file": "h-349aea6dfbbc-240w.webp",
+     "bytes": 6906
+    },
+    {
+     "w": 320,
+     "h": 427,
+     "file": "h-349aea6dfbbc-320w.webp",
+     "bytes": 15596
+    },
+    {
+     "w": 480,
+     "h": 640,
+     "file": "h-349aea6dfbbc-480w.webp",
+     "bytes": 49598
+    },
+    {
+     "w": 640,
+     "h": 853,
+     "file": "h-349aea6dfbbc-640w.webp",
+     "bytes": 109588
+    }
+   ]
+  },
+  "/assets/bridges-burned.webp": {
+   "w": 1365,
+   "h": 2047,
+   "variants": [
+    {
+     "w": 160,
+     "h": 240,
+     "file": "h-daacbe789a17-160w.webp",
+     "bytes": 2324
+    },
+    {
+     "w": 240,
+     "h": 360,
+     "file": "h-daacbe789a17-240w.webp",
+     "bytes": 3736
+    },
+    {
+     "w": 320,
+     "h": 480,
+     "file": "h-daacbe789a17-320w.webp",
+     "bytes": 5498
+    },
+    {
+     "w": 480,
+     "h": 720,
+     "file": "h-daacbe789a17-480w.webp",
+     "bytes": 8834
+    },
+    {
+     "w": 640,
+     "h": 960,
+     "file": "h-daacbe789a17-640w.webp",
+     "bytes": 12408
+    }
+   ]
+  },
+  "/assets/calendar-cover-2027.webp": {
+   "w": 2048,
+   "h": 1365,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "file": "h-0f9711eadcb5-480w.webp",
+     "bytes": 30486
+    },
+    {
+     "w": 640,
+     "h": 427,
+     "file": "h-0f9711eadcb5-640w.webp",
+     "bytes": 49146
+    },
+    {
+     "w": 800,
+     "h": 533,
+     "file": "h-0f9711eadcb5-800w.webp",
+     "bytes": 70462
+    },
+    {
+     "w": 1200,
+     "h": 800,
+     "file": "h-0f9711eadcb5-1200w.webp",
+     "bytes": 132492
+    },
+    {
+     "w": 1440,
+     "h": 960,
+     "file": "h-0f9711eadcb5-1440w.webp",
+     "bytes": 168746
+    }
+   ]
+  },
+  "/assets/cross-road.webp": {
+   "w": 1460,
+   "h": 820,
+   "variants": [
+    {
+     "w": 480,
+     "h": 270,
+     "file": "h-b88ffbcc1513-480w.webp",
+     "bytes": 14438
+    },
+    {
+     "w": 800,
+     "h": 449,
+     "file": "h-b88ffbcc1513-800w.webp",
+     "bytes": 30462
+    },
+    {
+     "w": 1200,
+     "h": 674,
+     "file": "h-b88ffbcc1513-1200w.webp",
+     "bytes": 53648
+    }
+   ]
+  },
+  "/assets/farewell-1988.webp": {
+   "w": 1890,
+   "h": 1063,
+   "variants": [
+    {
+     "w": 480,
+     "h": 270,
+     "file": "h-9ee07760fb68-480w.webp",
+     "bytes": 15808
+    },
+    {
+     "w": 800,
+     "h": 450,
+     "file": "h-9ee07760fb68-800w.webp",
+     "bytes": 35858
+    },
+    {
+     "w": 1200,
+     "h": 675,
+     "file": "h-9ee07760fb68-1200w.webp",
+     "bytes": 69218
+    }
+   ]
+  },
+  "/assets/millbank-assembled.webp": {
+   "w": 1536,
+   "h": 1536,
+   "variants": [
+    {
+     "w": 240,
+     "h": 240,
+     "file": "h-56c4bbe396e9-240w.webp",
+     "bytes": 10488
+    },
+    {
+     "w": 320,
+     "h": 320,
+     "file": "h-56c4bbe396e9-320w.webp",
+     "bytes": 17090
+    },
+    {
+     "w": 480,
+     "h": 480,
+     "file": "h-56c4bbe396e9-480w.webp",
+     "bytes": 31482
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "file": "h-56c4bbe396e9-640w.webp",
+     "bytes": 46830
+    }
+   ]
+  },
+  "/assets/millbank-candle.webp": {
+   "w": 1536,
+   "h": 1536,
+   "variants": [
+    {
+     "w": 240,
+     "h": 240,
+     "file": "h-f91a66b9cc1b-240w.webp",
+     "bytes": 7852
+    },
+    {
+     "w": 320,
+     "h": 320,
+     "file": "h-f91a66b9cc1b-320w.webp",
+     "bytes": 12784
+    },
+    {
+     "w": 480,
+     "h": 480,
+     "file": "h-f91a66b9cc1b-480w.webp",
+     "bytes": 23924
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "file": "h-f91a66b9cc1b-640w.webp",
+     "bytes": 37280
+    }
+   ]
+  },
+  "/assets/millbank-coasters.webp": {
+   "w": 1536,
+   "h": 1536,
+   "variants": [
+    {
+     "w": 240,
+     "h": 240,
+     "file": "h-86ec33fad783-240w.webp",
+     "bytes": 8694
+    },
+    {
+     "w": 320,
+     "h": 320,
+     "file": "h-86ec33fad783-320w.webp",
+     "bytes": 13616
+    },
+    {
+     "w": 480,
+     "h": 480,
+     "file": "h-86ec33fad783-480w.webp",
+     "bytes": 24290
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "file": "h-86ec33fad783-640w.webp",
+     "bytes": 33866
+    }
+   ]
+  },
+  "/assets/millbank-incense.webp": {
+   "w": 1536,
+   "h": 1536,
+   "variants": [
+    {
+     "w": 240,
+     "h": 240,
+     "file": "h-83f3dfe9f8e6-240w.webp",
+     "bytes": 4316
+    },
+    {
+     "w": 320,
+     "h": 320,
+     "file": "h-83f3dfe9f8e6-320w.webp",
+     "bytes": 7482
+    },
+    {
+     "w": 480,
+     "h": 480,
+     "file": "h-83f3dfe9f8e6-480w.webp",
+     "bytes": 16120
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "file": "h-83f3dfe9f8e6-640w.webp",
+     "bytes": 29850
+    }
+   ]
+  },
+  "/assets/narrow-encounters.webp": {
+   "w": 527,
+   "h": 791,
+   "variants": [
+    {
+     "w": 240,
+     "h": 360,
+     "file": "h-923435bdbb15-240w.webp",
+     "bytes": 23842
+    },
+    {
+     "w": 320,
+     "h": 480,
+     "file": "h-923435bdbb15-320w.webp",
+     "bytes": 39520
+    },
+    {
+     "w": 480,
+     "h": 720,
+     "file": "h-923435bdbb15-480w.webp",
+     "bytes": 76550
+    }
+   ]
+  },
+  "/assets/nonstalgia.webp": {
+   "w": 581,
+   "h": 789,
+   "variants": [
+    {
+     "w": 240,
+     "h": 326,
+     "file": "h-2176ff0f74d9-240w.webp",
+     "bytes": 16770
+    },
+    {
+     "w": 480,
+     "h": 652,
+     "file": "h-2176ff0f74d9-480w.webp",
+     "bytes": 56460
+    }
+   ]
+  },
+  "/assets/prison-art-01.webp": {
+   "w": 1447,
+   "h": 2048,
+   "variants": [
+    {
+     "w": 240,
+     "h": 340,
+     "file": "h-0e4df01af65e-240w.webp",
+     "bytes": 10462
+    },
+    {
+     "w": 480,
+     "h": 679,
+     "file": "h-0e4df01af65e-480w.webp",
+     "bytes": 41574
+    },
+    {
+     "w": 640,
+     "h": 906,
+     "file": "h-0e4df01af65e-640w.webp",
+     "bytes": 80828
+    }
+   ]
+  },
+  "/assets/prison-art-02.webp": {
+   "w": 1447,
+   "h": 2048,
+   "variants": [
+    {
+     "w": 240,
+     "h": 340,
+     "file": "h-351430c3164f-240w.webp",
+     "bytes": 25882
+    },
+    {
+     "w": 480,
+     "h": 679,
+     "file": "h-351430c3164f-480w.webp",
+     "bytes": 83330
+    },
+    {
+     "w": 640,
+     "h": 906,
+     "file": "h-351430c3164f-640w.webp",
+     "bytes": 128842
+    }
+   ]
+  },
+  "/assets/prison-art-03.webp": {
+   "w": 594,
+   "h": 840,
+   "variants": [
+    {
+     "w": 240,
+     "h": 339,
+     "file": "h-a3f028ad622a-240w.webp",
+     "bytes": 12576
+    },
+    {
+     "w": 480,
+     "h": 679,
+     "file": "h-a3f028ad622a-480w.webp",
+     "bytes": 30710
+    }
+   ]
+  },
+  "/assets/prison-art-04.webp": {
+   "w": 560,
+   "h": 790,
+   "variants": [
+    {
+     "w": 240,
+     "h": 339,
+     "file": "h-09439763b0c6-240w.webp",
+     "bytes": 10578
+    },
+    {
+     "w": 480,
+     "h": 677,
+     "file": "h-09439763b0c6-480w.webp",
+     "bytes": 24912
+    }
+   ]
+  },
+  "/assets/prison-art-05.webp": {
+   "w": 1447,
+   "h": 2048,
+   "variants": [
+    {
+     "w": 240,
+     "h": 340,
+     "file": "h-c7d7f2cb4e21-240w.webp",
+     "bytes": 25416
+    },
+    {
+     "w": 480,
+     "h": 679,
+     "file": "h-c7d7f2cb4e21-480w.webp",
+     "bytes": 74498
+    },
+    {
+     "w": 640,
+     "h": 906,
+     "file": "h-c7d7f2cb4e21-640w.webp",
+     "bytes": 111872
+    }
+   ]
+  },
+  "/assets/prison-art-06.webp": {
+   "w": 1448,
+   "h": 2048,
+   "variants": [
+    {
+     "w": 240,
+     "h": 339,
+     "file": "h-8e879b8eb9ca-240w.webp",
+     "bytes": 12090
+    },
+    {
+     "w": 480,
+     "h": 679,
+     "file": "h-8e879b8eb9ca-480w.webp",
+     "bytes": 35696
+    },
+    {
+     "w": 640,
+     "h": 905,
+     "file": "h-8e879b8eb9ca-640w.webp",
+     "bytes": 54712
+    }
+   ]
+  },
+  "/assets/prison-art-07.webp": {
+   "w": 1447,
+   "h": 2048,
+   "variants": [
+    {
+     "w": 240,
+     "h": 340,
+     "file": "h-2e4a7162dd65-240w.webp",
+     "bytes": 20880
+    },
+    {
+     "w": 480,
+     "h": 679,
+     "file": "h-2e4a7162dd65-480w.webp",
+     "bytes": 50100
+    },
+    {
+     "w": 640,
+     "h": 906,
+     "file": "h-2e4a7162dd65-640w.webp",
+     "bytes": 69360
+    }
+   ]
+  },
+  "/assets/prison-art-08.webp": {
+   "w": 1447,
+   "h": 2048,
+   "variants": [
+    {
+     "w": 240,
+     "h": 340,
+     "file": "h-34cf7e534f73-240w.webp",
+     "bytes": 15826
+    },
+    {
+     "w": 480,
+     "h": 679,
+     "file": "h-34cf7e534f73-480w.webp",
+     "bytes": 52318
+    },
+    {
+     "w": 640,
+     "h": 906,
+     "file": "h-34cf7e534f73-640w.webp",
+     "bytes": 79276
+    }
+   ]
+  },
+  "/assets/prison-art-09.webp": {
+   "w": 1447,
+   "h": 2048,
+   "variants": [
+    {
+     "w": 240,
+     "h": 340,
+     "file": "h-36d645190c5c-240w.webp",
+     "bytes": 15086
+    },
+    {
+     "w": 480,
+     "h": 679,
+     "file": "h-36d645190c5c-480w.webp",
+     "bytes": 36954
+    },
+    {
+     "w": 640,
+     "h": 906,
+     "file": "h-36d645190c5c-640w.webp",
+     "bytes": 53480
+    }
+   ]
+  },
+  "/assets/prison-art-logo.webp": {
+   "w": 1260,
+   "h": 1367,
+   "variants": [
+    {
+     "w": 96,
+     "h": 104,
+     "file": "h-1e3440930b04-96w.webp",
+     "bytes": 1868
+    },
+    {
+     "w": 160,
+     "h": 174,
+     "file": "h-1e3440930b04-160w.webp",
+     "bytes": 3172
+    }
+   ]
+  },
+  "/assets/prison-art-phone-01.webp": {
+   "w": 1238,
+   "h": 1647,
+   "variants": [
+    {
+     "w": 160,
+     "h": 213,
+     "file": "h-feffbdcff30a-160w.webp",
+     "bytes": 3544
+    },
+    {
+     "w": 240,
+     "h": 319,
+     "file": "h-feffbdcff30a-240w.webp",
+     "bytes": 5990
+    },
+    {
+     "w": 480,
+     "h": 639,
+     "file": "h-feffbdcff30a-480w.webp",
+     "bytes": 14652
+    },
+    {
+     "w": 800,
+     "h": 1064,
+     "file": "h-feffbdcff30a-800w.webp",
+     "bytes": 28152
+    }
+   ]
+  },
+  "/assets/prison-art-phone-02.webp": {
+   "w": 1344,
+   "h": 1698,
+   "variants": [
+    {
+     "w": 160,
+     "h": 202,
+     "file": "h-94aed66665d6-160w.webp",
+     "bytes": 2758
+    },
+    {
+     "w": 240,
+     "h": 303,
+     "file": "h-94aed66665d6-240w.webp",
+     "bytes": 4344
+    },
+    {
+     "w": 480,
+     "h": 606,
+     "file": "h-94aed66665d6-480w.webp",
+     "bytes": 10014
+    },
+    {
+     "w": 800,
+     "h": 1011,
+     "file": "h-94aed66665d6-800w.webp",
+     "bytes": 19252
+    }
+   ]
+  },
+  "/assets/prison-art-phone-03.webp": {
+   "w": 1344,
+   "h": 1721,
+   "variants": [
+    {
+     "w": 160,
+     "h": 205,
+     "file": "h-efd51e3f9838-160w.webp",
+     "bytes": 2360
+    },
+    {
+     "w": 240,
+     "h": 307,
+     "file": "h-efd51e3f9838-240w.webp",
+     "bytes": 4204
+    },
+    {
+     "w": 480,
+     "h": 615,
+     "file": "h-efd51e3f9838-480w.webp",
+     "bytes": 11846
+    },
+    {
+     "w": 800,
+     "h": 1024,
+     "file": "h-efd51e3f9838-800w.webp",
+     "bytes": 25006
+    }
+   ]
+  },
+  "/assets/prison-art-shirt-01.webp": {
+   "w": 1280,
+   "h": 1539,
+   "variants": [
+    {
+     "w": 160,
+     "h": 192,
+     "file": "h-b0db29be933c-160w.webp",
+     "bytes": 3196
+    },
+    {
+     "w": 240,
+     "h": 289,
+     "file": "h-b0db29be933c-240w.webp",
+     "bytes": 5652
+    },
+    {
+     "w": 480,
+     "h": 577,
+     "file": "h-b0db29be933c-480w.webp",
+     "bytes": 14526
+    },
+    {
+     "w": 800,
+     "h": 962,
+     "file": "h-b0db29be933c-800w.webp",
+     "bytes": 28908
+    }
+   ]
+  },
+  "/assets/prison-art-shirt-02.webp": {
+   "w": 1344,
+   "h": 1682,
+   "variants": [
+    {
+     "w": 160,
+     "h": 200,
+     "file": "h-2abc037e46d9-160w.webp",
+     "bytes": 2962
+    },
+    {
+     "w": 240,
+     "h": 300,
+     "file": "h-2abc037e46d9-240w.webp",
+     "bytes": 5020
+    },
+    {
+     "w": 480,
+     "h": 601,
+     "file": "h-2abc037e46d9-480w.webp",
+     "bytes": 12098
+    },
+    {
+     "w": 800,
+     "h": 1001,
+     "file": "h-2abc037e46d9-800w.webp",
+     "bytes": 24138
+    }
+   ]
+  },
+  "/assets/prison-art-shirt-03.webp": {
+   "w": 1496,
+   "h": 1325,
+   "variants": [
+    {
+     "w": 160,
+     "h": 142,
+     "file": "h-de15564b80f9-160w.webp",
+     "bytes": 1540
+    },
+    {
+     "w": 240,
+     "h": 213,
+     "file": "h-de15564b80f9-240w.webp",
+     "bytes": 2896
+    },
+    {
+     "w": 480,
+     "h": 425,
+     "file": "h-de15564b80f9-480w.webp",
+     "bytes": 8366
+    },
+    {
+     "w": 800,
+     "h": 709,
+     "file": "h-de15564b80f9-800w.webp",
+     "bytes": 18782
+    }
+   ]
+  },
+  "/assets/qr-beer-hall.webp": {
+   "w": 430,
+   "h": 430,
+   "variants": [
+    {
+     "w": 160,
+     "h": 160,
+     "file": "h-f72e9d8a04ff-160w.webp",
+     "bytes": 7394
+    },
+    {
+     "w": 320,
+     "h": 320,
+     "file": "h-f72e9d8a04ff-320w.webp",
+     "bytes": 10990
+    }
+   ]
+  },
+  "/assets/qr-prison-art.webp": {
+   "w": 430,
+   "h": 430,
+   "variants": [
+    {
+     "w": 160,
+     "h": 160,
+     "file": "h-26757d1a1f13-160w.webp",
+     "bytes": 7004
+    },
+    {
+     "w": 320,
+     "h": 320,
+     "file": "h-26757d1a1f13-320w.webp",
+     "bytes": 10492
+    }
+   ]
+  },
+  "/assets/shenghua-wang-portrait.webp": {
+   "w": 332,
+   "h": 539,
+   "variants": [
+    {
+     "w": 160,
+     "h": 260,
+     "file": "h-c71ab4d8ad5a-160w.webp",
+     "bytes": 2106
+    },
+    {
+     "w": 240,
+     "h": 390,
+     "file": "h-c71ab4d8ad5a-240w.webp",
+     "bytes": 4174
+    },
+    {
+     "w": 320,
+     "h": 520,
+     "file": "h-c71ab4d8ad5a-320w.webp",
+     "bytes": 6956
+    }
+   ]
+  },
+  "/assets/sick-dust.webp": {
+   "w": 1600,
+   "h": 900,
+   "variants": [
+    {
+     "w": 480,
+     "h": 270,
+     "file": "h-b2ef366d6c9b-480w.webp",
+     "bytes": 3720
+    },
+    {
+     "w": 800,
+     "h": 450,
+     "file": "h-b2ef366d6c9b-800w.webp",
+     "bytes": 6952
+    },
+    {
+     "w": 1200,
+     "h": 675,
+     "file": "h-b2ef366d6c9b-1200w.webp",
+     "bytes": 11706
+    }
+   ]
+  },
+  "/assets/travel/museum-guide.webp": {
+   "w": 559,
+   "h": 784,
+   "variants": [
+    {
+     "w": 240,
+     "h": 337,
+     "file": "h-c6a9a0c9516f-240w.webp",
+     "bytes": 2464
+    },
+    {
+     "w": 320,
+     "h": 449,
+     "file": "h-c6a9a0c9516f-320w.webp",
+     "bytes": 3934
+    },
+    {
+     "w": 480,
+     "h": 673,
+     "file": "h-c6a9a0c9516f-480w.webp",
+     "bytes": 7120
+    }
+   ]
+  },
+  "/assets/travel/photo-013.webp": {
+   "w": 1200,
+   "h": 900,
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "file": "h-0ebc7af0b97a-480w.webp",
+     "bytes": 12592
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "file": "h-0ebc7af0b97a-800w.webp",
+     "bytes": 25838
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "file": "h-0ebc7af0b97a-960w.webp",
+     "bytes": 32690
+    },
+    {
+     "w": 1200,
+     "h": 900,
+     "file": "h-0ebc7af0b97a-1200w.webp",
+     "bytes": 48374
+    }
+   ]
+  },
+  "/assets/travel/photo-016.webp": {
+   "w": 1200,
+   "h": 901,
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "file": "h-b3f03ae336ad-480w.webp",
+     "bytes": 52844
+    },
+    {
+     "w": 800,
+     "h": 601,
+     "file": "h-b3f03ae336ad-800w.webp",
+     "bytes": 126390
+    },
+    {
+     "w": 960,
+     "h": 721,
+     "file": "h-b3f03ae336ad-960w.webp",
+     "bytes": 168696
+    },
+    {
+     "w": 1200,
+     "h": 901,
+     "file": "h-b3f03ae336ad-1200w.webp",
+     "bytes": 225256
+    }
+   ]
+  },
+  "/assets/travel/photo-029.webp": {
+   "w": 1200,
+   "h": 900,
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "file": "h-359c06e5e860-480w.webp",
+     "bytes": 30474
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "file": "h-359c06e5e860-800w.webp",
+     "bytes": 73320
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "file": "h-359c06e5e860-960w.webp",
+     "bytes": 98138
+    },
+    {
+     "w": 1200,
+     "h": 900,
+     "file": "h-359c06e5e860-1200w.webp",
+     "bytes": 134306
+    }
+   ]
+  },
+  "/assets/travel/photo-037.webp": {
+   "w": 1200,
+   "h": 855,
+   "variants": [
+    {
+     "w": 480,
+     "h": 342,
+     "file": "h-e585f6c13224-480w.webp",
+     "bytes": 8458
+    },
+    {
+     "w": 800,
+     "h": 570,
+     "file": "h-e585f6c13224-800w.webp",
+     "bytes": 16586
+    },
+    {
+     "w": 960,
+     "h": 684,
+     "file": "h-e585f6c13224-960w.webp",
+     "bytes": 20816
+    },
+    {
+     "w": 1200,
+     "h": 855,
+     "file": "h-e585f6c13224-1200w.webp",
+     "bytes": 27408
+    }
+   ]
+  },
+  "/assets/travel/photo-047.webp": {
+   "w": 1200,
+   "h": 900,
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "file": "h-e098200a3b6d-480w.webp",
+     "bytes": 4650
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "file": "h-e098200a3b6d-800w.webp",
+     "bytes": 9264
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "file": "h-e098200a3b6d-960w.webp",
+     "bytes": 11432
+    },
+    {
+     "w": 1200,
+     "h": 900,
+     "file": "h-e098200a3b6d-1200w.webp",
+     "bytes": 14820
+    }
+   ]
+  },
+  "/assets/travel/photo-063.webp": {
+   "w": 1200,
+   "h": 904,
+   "variants": [
+    {
+     "w": 480,
+     "h": 362,
+     "file": "h-ce6a1e833f89-480w.webp",
+     "bytes": 40442
+    },
+    {
+     "w": 800,
+     "h": 603,
+     "file": "h-ce6a1e833f89-800w.webp",
+     "bytes": 88796
+    },
+    {
+     "w": 960,
+     "h": 723,
+     "file": "h-ce6a1e833f89-960w.webp",
+     "bytes": 114324
+    },
+    {
+     "w": 1200,
+     "h": 904,
+     "file": "h-ce6a1e833f89-1200w.webp",
+     "bytes": 147024
+    }
+   ]
+  },
+  "/assets/travel/photo-087.webp": {
+   "w": 1200,
+   "h": 904,
+   "variants": [
+    {
+     "w": 480,
+     "h": 362,
+     "file": "h-71e4147f02b8-480w.webp",
+     "bytes": 42642
+    },
+    {
+     "w": 800,
+     "h": 603,
+     "file": "h-71e4147f02b8-800w.webp",
+     "bytes": 91250
+    },
+    {
+     "w": 960,
+     "h": 723,
+     "file": "h-71e4147f02b8-960w.webp",
+     "bytes": 116830
+    },
+    {
+     "w": 1200,
+     "h": 904,
+     "file": "h-71e4147f02b8-1200w.webp",
+     "bytes": 151264
+    }
+   ]
+  },
+  "/assets/travel/photo-094.webp": {
+   "w": 1200,
+   "h": 928,
+   "variants": [
+    {
+     "w": 480,
+     "h": 371,
+     "file": "h-9f5afb5a5ad1-480w.webp",
+     "bytes": 5430
+    },
+    {
+     "w": 800,
+     "h": 619,
+     "file": "h-9f5afb5a5ad1-800w.webp",
+     "bytes": 10032
+    },
+    {
+     "w": 960,
+     "h": 742,
+     "file": "h-9f5afb5a5ad1-960w.webp",
+     "bytes": 12536
+    },
+    {
+     "w": 1200,
+     "h": 928,
+     "file": "h-9f5afb5a5ad1-1200w.webp",
+     "bytes": 15550
+    }
+   ]
+  },
+  "/assets/travel/photo-104.webp": {
+   "w": 1200,
+   "h": 904,
+   "variants": [
+    {
+     "w": 480,
+     "h": 362,
+     "file": "h-aae27565757c-480w.webp",
+     "bytes": 36164
+    },
+    {
+     "w": 800,
+     "h": 603,
+     "file": "h-aae27565757c-800w.webp",
+     "bytes": 81918
+    },
+    {
+     "w": 960,
+     "h": 723,
+     "file": "h-aae27565757c-960w.webp",
+     "bytes": 106618
+    },
+    {
+     "w": 1200,
+     "h": 904,
+     "file": "h-aae27565757c-1200w.webp",
+     "bytes": 143000
+    }
+   ]
+  },
+  "/assets/travel/photo-138.webp": {
+   "w": 1200,
+   "h": 900,
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "file": "h-6649fdf0213e-480w.webp",
+     "bytes": 23820
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "file": "h-6649fdf0213e-800w.webp",
+     "bytes": 50374
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "file": "h-6649fdf0213e-960w.webp",
+     "bytes": 64710
+    },
+    {
+     "w": 1200,
+     "h": 900,
+     "file": "h-6649fdf0213e-1200w.webp",
+     "bytes": 85700
+    }
+   ]
+  },
+  "/assets/travel/photo-171.webp": {
+   "w": 1200,
+   "h": 900,
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "file": "h-d4c3ce8b19c6-480w.webp",
+     "bytes": 7918
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "file": "h-d4c3ce8b19c6-800w.webp",
+     "bytes": 15954
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "file": "h-d4c3ce8b19c6-960w.webp",
+     "bytes": 19980
+    },
+    {
+     "w": 1200,
+     "h": 900,
+     "file": "h-d4c3ce8b19c6-1200w.webp",
+     "bytes": 27620
+    }
+   ]
+  },
+  "/assets/travel/photo-190.webp": {
+   "w": 1200,
+   "h": 630,
+   "variants": [
+    {
+     "w": 480,
+     "h": 252,
+     "file": "h-025fc62a2c86-480w.webp",
+     "bytes": 6484
+    },
+    {
+     "w": 800,
+     "h": 420,
+     "file": "h-025fc62a2c86-800w.webp",
+     "bytes": 12688
+    },
+    {
+     "w": 960,
+     "h": 504,
+     "file": "h-025fc62a2c86-960w.webp",
+     "bytes": 15974
+    },
+    {
+     "w": 1200,
+     "h": 630,
+     "file": "h-025fc62a2c86-1200w.webp",
+     "bytes": 21286
+    }
+   ]
+  },
+  "/assets/wild-rose.webp": {
+   "w": 1591,
+   "h": 2048,
+   "variants": [
+    {
+     "w": 240,
+     "h": 309,
+     "file": "h-3b36360f7fdd-240w.webp",
+     "bytes": 8910
+    },
+    {
+     "w": 480,
+     "h": 618,
+     "file": "h-3b36360f7fdd-480w.webp",
+     "bytes": 20080
+    },
+    {
+     "w": 640,
+     "h": 824,
+     "file": "h-3b36360f7fdd-640w.webp",
+     "bytes": 27734
+    }
+   ]
+  }
+ }
+}
