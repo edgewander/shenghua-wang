@@ -21,7 +21,8 @@ if (!CHROME) throw new Error('Chromium/Chrome not found; set CHROME_PATH');
 
 const PORT = 9471;
 const BASE = `http://127.0.0.1:${PORT}/`;
-const server = spawn('python', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], { cwd: ROOT, stdio: 'ignore' });
+const PY = process.platform === 'win32' ? 'python' : 'python3';
+const server = spawn(PY, ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], { cwd: ROOT, stdio: 'ignore' });
 await new Promise(r => setTimeout(r, 800));
 
 async function target(id) {
