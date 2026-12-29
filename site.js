@@ -34,9 +34,11 @@
 
   // Fetch the two original PDF parts on demand and show size / progress feedback.
   const pdfButtons=[...document.querySelectorAll('[data-pdf]')];
+  // Resolve PDF parts relative to site.js so both Chinese and English pages hit /assets/.
+  const pdfBase=new URL('.',[...document.scripts].map(s=>s.src).find(src=>/site\.js/.test(src))||location.href).href;
   let pdfPromise, controller;
   async function fetchPart(n, signal, report) {
-    const response=await fetch('assets/prison-art-09-part'+n+'.bin',{signal});
+    const response=await fetch(pdfBase+'assets/prison-art-09-part'+n+'.bin',{signal});
     if(!response.ok) throw Error('PDF fetch failed');
     const declared=Number(response.headers.get('content-length'))||0;
     report(0,declared);

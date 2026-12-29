@@ -1,4 +1,4 @@
-name: Homepage preview
+name: Homepage verification
 on:
   pull_request:
     branches: [main]
@@ -6,17 +6,15 @@ on:
 permissions:
   contents: read
 jobs:
-  preview:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-node@v4
         with:
-          python-version: '3.12'
-      - run: pip install pillow beautifulsoup4 playwright
-      - run: python -m playwright install --with-deps chromium
-      - run: python tools/home_preview.py
+          node-version: '20'
+      - run: node tools/verify_home.mjs verification-output
       - uses: actions/upload-artifact@v4
         with:
-          name: homepage-preview
-          path: preview-output/
+          name: homepage-verification
+          path: verification-output/

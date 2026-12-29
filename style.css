@@ -498,5 +498,6 @@ html[lang=en] [data-en] > span[lang=en] {display:none!important}
  .home-page #journeys.journey-feature {width:calc(100% - 36px)}
  .home-page .journey-feature-copy {padding-right:65px!important}
  .home-page .merch-gallery {grid-template-columns:repeat(3,minmax(0,1fr))}
+ html[lang=en] .home-page .masthead nav {flex-wrap:wrap;white-space:normal;gap:4px 14px;overflow-x:visible}
 }
 @media(prefers-reduced-motion:reduce){.journey-slides img {transition:none}}
